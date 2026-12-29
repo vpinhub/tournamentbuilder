@@ -54,7 +54,7 @@ function matchedAuthorsOf(authors) {
 function scoreRelease(tf) {
     let score = 0;
     if (!tf.parentId) score += 10; // prefer a root release over a "MOD of X" variant
-    if (tf.tableFormat === 'VPX') score += 5;
+    if (tf.tableFormat === 'VPX') score += 20; // must outweigh the root bonus: never pick FP/FX over VPX
     score += matchedAuthorsOf(tf.authors).length;
     score += (tf.updatedAt || 0) / 1e15; // tiny tiebreaker toward newer releases
     return score;
@@ -110,6 +110,8 @@ function buildPoolEntry(game, tf) {
         authors: tf.authors || [],
         matchedAuthors: matchedAuthorsOf(tf.authors),
         features: tf.features || [],
+        format: tf.tableFormat || null,
+        version: tf.version || null,
         b2sImageUrl: pickBestB2sImage(game, tf),
         tableImageUrl: tf.imgUrl || game.imgUrl || null,
         ipdbUrl: game.ipdbUrl || null,

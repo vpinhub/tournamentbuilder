@@ -1,0 +1,52 @@
+name: Update tournament data
+
+on:
+  # GitHub's cron is UTC and does NOT follow daylight saving.
+  #   14:00 UTC = 10:00 US Eastern while EDT is in effect (mid-Mar - early Nov)
+  #             =  9:00 US Eastern while EST is in effect (rest of the year)
+  # For 10:00 EST year-round instead, change this to "0 15 * * *".
+  schedule:
+    - cron: "0 14 * * *"
+  # Also lets you run it on demand from the repo's Actions tab.
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild data/pool.json and data/history.json
+        run: python scripts/update_data.py
+
+      - name: Commit and push if the data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/pool.json data/history.json
+          if [ -z "$(git diff --cached --name-only)" ]; then
+            echo "No file changes - nothing to commit."
+            exit 0
+          fi
+          # Skip runs where only the generatedAt timestamp moved.
+          if [ -z "$(git diff --cached -U0 | grep '^[+-][^+-]' | grep -v '"generatedAt"')" ]; then
+            echo "Only the timestamp changed - nothing to commit."
+            git restore --staged data/pool.json data/history.json
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh tournament data"
+          git push
+          # Pushes made with GITHUB_TOKEN may not trigger a Pages build, so ask for one.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

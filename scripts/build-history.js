@@ -22,6 +22,12 @@ const COMPETITION_LABELS = {
     Thursday_Throwdown: 'Thursday Throwdown',
 };
 
+// Results saved under a name that differs from the VPS table name.
+// Keep in sync with scripts/update_data.py.
+const HISTORY_ALIASES = {
+    'lost in space (sega 1998) drjones comic-book edition': 'lost in space',
+};
+
 function parseDateFromName(name) {
     const m = name.match(/(\d{4}-\d{2}-\d{2})/);
     return m ? m[1] : null;
@@ -61,7 +67,8 @@ async function main() {
     const byTable = {};
     for (const rec of records) {
         if (!rec) continue;
-        const key = rec.table.trim().toLowerCase();
+        const rawKey = rec.table.trim().toLowerCase();
+        const key = HISTORY_ALIASES[rawKey] || rawKey;
         const existing = byTable[key];
         if (!existing || rec.date > existing.date) {
             byTable[key] = {

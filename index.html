@@ -201,7 +201,10 @@
 
     <div class="card">
         <div class="card-title">🎰 Pick a Table
-            <button class="btn secondary" id="randomBtn">🎲 Random from pool</button>
+            <div class="row">
+                <div class="checkbox-row"><input type="checkbox" id="skipPlayed" checked><label for="skipPlayed" style="text-transform:none; letter-spacing:0; opacity:1; font-size:1em; margin:0; color:var(--text-gray);">Skip already played</label></div>
+                <button class="btn secondary" id="randomBtn">🎲 Random from pool</button>
+            </div>
         </div>
         <p style="font-size:0.85em; opacity:0.65; margin-bottom:0.75rem;" id="poolStatus">Loading pool…</p>
 
@@ -366,6 +369,7 @@
 <script>
 let allTables = [];
 let history = {};
+let dataUpdated = null;
 let selected = null;
 let series = 'swl';
 let overridePanelOpen = false;
@@ -384,12 +388,27 @@ async function loadPool() {
             const h = await historyRes.json();
             history = h.byTable || {};
         } catch (e) { history = {}; }
-        const poolCount = allTables.filter(t => t.inPool).length;
-        el('poolStatus').textContent = `${allTables.length} tables in the VPS database — ${poolCount} eligible for Random (nFozzy + VPW-family releases). Search reaches every table.`;
+        dataUpdated = data.generatedAt ? new Date(data.generatedAt) : null;
+        renderPoolStatus();
     } catch (e) {
         el('poolStatus').innerHTML = '<span style="color:#ef4444">Could not load data/pool.json — serve this folder with a local web server (fetch() cannot read local files directly).</span>';
     }
 }
+
+// Tables the Random button may draw from, honouring "Skip already played".
+function getRandomCandidates() {
+    const pool = allTables.filter(t => t.inPool);
+    return el('skipPlayed').checked ? pool.filter(t => !getHistoryFor(t)) : pool;
+}
+
+function renderPoolStatus() {
+    const updated = dataUpdated
+        ? ` Data updated ${dataUpdated.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}.`
+        : '';
+    el('poolStatus').textContent = `${allTables.length} tables in the VPS database — ${getRandomCandidates().length} eligible for Random (nFozzy + VPW-family releases). Search reaches every table.${updated}`;
+}
+
+el('skipPlayed').addEventListener('change', renderPoolStatus);
 
 document.querySelectorAll('.series-btn').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -423,7 +442,7 @@ el('clearOverrideBtn').addEventListener('click', () => {
 el('copyOverrideBtn').addEventListener('click', () => copyTextarea('overrideJsonOut', el('copyOverrideBtn')));
 
 el('randomBtn').addEventListener('click', () => {
-    const eligible = allTables.filter(t => t.inPool);
+    const eligible = getRandomCandidates();
     if (!eligible.length) return;
     const table = eligible[Math.floor(Math.random() * eligible.length)];
     selectTable(table);
@@ -473,6 +492,16 @@ function getHistoryFor(table) {
     return history[table.name.trim().toLowerCase()] || null;
 }
 
+// Results only record a table name, so same-named tables can't be told apart.
+function sharesName(table) {
+    const name = table.name.trim().toLowerCase();
+    return allTables.some(t => t.tableId !== table.tableId && t.name.trim().toLowerCase() === name);
+}
+
+function hasNfozzy(table) {
+    return (table.features || []).some(f => /nfozzy/i.test(f));
+}
+
 function renderSelectedBlock() {
     const t = selected;
     const themeTags = (t.theme || []).map(x => `<span class="tag">${escapeHtml(x)}</span>`).join('');
@@ -481,9 +510,13 @@ function renderSelectedBlock() {
         return `<span class="tag${isMatch ? ' match' : ''}">${escapeHtml(a)}</span>`;
     }).join('');
     const poolBadge = t.inPool ? '<span class="tag match">⭐ In auto-pick pool</span>' : '';
+    const releaseText = t.format ? ` · ${escapeHtml(t.format)}${t.version ? ' release ' + escapeHtml(t.version) : ''}` : '';
+    const formatWarning = t.format && t.format !== 'VPX'
+        ? `<div style="color:#fbbf24; font-size:0.85em; margin-bottom:0.5rem;">⚠️ No VPX release listed — this is a ${escapeHtml(t.format)} table.</div>`
+        : '';
     const hist = getHistoryFor(t);
     const historyLine = hist
-        ? `<div style="margin-top:0.6rem; font-size:0.85em; opacity:0.85;">🕓 Last played: <strong>${escapeHtml(hist.competition)}</strong> (${escapeHtml(hist.period || '')}) — Winner: <strong>${escapeHtml(hist.winner || 'unknown')}</strong></div>`
+        ? `<div style="margin-top:0.6rem; font-size:0.85em; opacity:0.85;">🕓 Last played: <strong>${escapeHtml(hist.competition)}</strong> (${escapeHtml(hist.period || '')}) — Winner: <strong>${escapeHtml(hist.winner || 'unknown')}</strong>${sharesName(t) ? '<br>⚠️ More than one table has this name — check this is the one that was played, and edit the Discord message if not.' : ''}</div>`
         : '<div style="margin-top:0.6rem; font-size:0.85em; opacity:0.5;">🕓 Not previously run in Special When Lit or Thursday Throwdown.</div>';
     el('selectedTableBlock').className = '';
     el('selectedTableBlock').innerHTML = `
@@ -491,7 +524,8 @@ function renderSelectedBlock() {
             <img src="${t.b2sImageUrl || t.tableImageUrl || ''}" alt="${escapeHtml(t.name)} backglass" onerror="this.style.display='none'">
             <div class="meta">
                 <h2>${escapeHtml(t.name)}</h2>
-                <div style="opacity:0.7; margin-bottom:0.5rem;">${escapeHtml(t.manufacturer || 'Unknown')} · ${t.year || '—'} · ${escapeHtml(t.type || '')}</div>
+                <div style="opacity:0.7; margin-bottom:0.5rem;">${escapeHtml(t.manufacturer || 'Unknown')} · ${t.year || '—'} · ${escapeHtml(t.type || '')}${releaseText}</div>
+                ${formatWarning}
                 <div>${themeTags} ${poolBadge}</div>
                 <div style="margin-top:0.4rem;">${authorTags}</div>
                 ${historyLine}
@@ -620,7 +654,7 @@ function buildDiscordMessage() {
     const themeText = (t.theme || []).join(' / ') || 'Pinball';
     const creditAuthors = getCreditAuthors(t, ', ');
 
-    let intro = `Get ready to take on **${t.name} (${t.manufacturer || 'Unknown'}${t.year ? ' ' + t.year : ''})**! We're playing the fantastic release from **${creditAuthors}**, featuring nFozzy physics for a truly authentic feel. Grab the flippers, learn the rules, and let's see who can rack up the biggest score and claim the number one spot on the leaderboards!`;
+    let intro = `Get ready to take on **${t.name} (${t.manufacturer || 'Unknown'}${t.year ? ' ' + t.year : ''})**! We're playing the fantastic release from **${creditAuthors}**${hasNfozzy(t) ? ', featuring nFozzy physics for a truly authentic feel' : ''}. Grab the flippers, learn the rules, and let's see who can rack up the biggest score and claim the number one spot on the leaderboards!`;
 
     let lines = [];
     lines.push(`## ${emoji1} **NEW TOURNAMENT: ${t.name.toUpperCase()} (${(t.manufacturer || '').toUpperCase()}${t.year ? ' ' + t.year : ''})** ${emoji2}`);

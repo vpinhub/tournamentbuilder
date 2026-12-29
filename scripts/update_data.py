@@ -54,6 +54,12 @@ COMPETITION_LABELS = {
     "Thursday_Throwdown": "Thursday Throwdown",
 }
 
+# Results saved under a name that differs from the VPS table name
+# (both lowercase). Without this the table looks never-played.
+HISTORY_ALIASES = {
+    "lost in space (sega 1998) drjones comic-book edition": "lost in space",
+}
+
 
 def fetch_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "tournament-creator-update/1.0"})
@@ -93,7 +99,7 @@ def score_release(tf):
     if not tf.get("parentId"):
         score += 10
     if tf.get("tableFormat") == "VPX":
-        score += 5
+        score += 20  # must outweigh the root bonus: never pick FP/FX over a VPX release
     score += len(matched_authors_of(tf.get("authors")))
     score += (tf.get("updatedAt") or 0) / 1e15
     return score
@@ -161,6 +167,8 @@ def build_pool_entry(game, tf):
         "authors": tf.get("authors") or [],
         "matchedAuthors": matched_authors_of(tf.get("authors")),
         "features": tf.get("features") or [],
+        "format": tf.get("tableFormat") or None,
+        "version": tf.get("version") or None,
         "b2sImageUrl": pick_best_b2s_image(game, tf),
         "tableImageUrl": tf.get("imgUrl") or game.get("imgUrl") or None,
         "ipdbUrl": game.get("ipdbUrl") or None,
@@ -260,6 +268,7 @@ def build_history():
         if not rec:
             continue
         key = rec["table"].strip().lower()
+        key = HISTORY_ALIASES.get(key, key)
         existing = by_table.get(key)
         if existing is None or rec["date"] > existing["date"]:
             by_table[key] = {
