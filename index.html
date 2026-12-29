@@ -625,7 +625,7 @@ function getCreditAuthors(t, joiner) {
 
 function buildChatMessage(t) {
     const mfgYear = t.manufacturer ? ` (${t.manufacturer}${t.year ? ' ' + t.year : ''})` : '';
-    const credit = getCreditAuthors(t, ' & ');
+    const credit = (t.authors || [])[0] || 'the community'; // VPS lists the release author first
     const link = series === 'custom' ? buildHelperUrl() : 'https://vpinhub.com/competition';
     return `This week's table is ${t.name}${mfgYear}! Released by ${credit}! Post Scores and Find the table at ${link}`;
 }
