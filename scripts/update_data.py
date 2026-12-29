@@ -47,6 +47,8 @@ TARGET_AUTHORS = [
     "tastywasps",
     "rothbauerw",
     "g5k",
+    "jpsalas",
+    "=burger",  # leading "=" means exact name: plain "burger" also hits Burgereater289
 ]
 
 COMPETITION_LABELS = {
@@ -83,7 +85,9 @@ def write_json(path, obj):
 
 def matches_target_author(author):
     lower = author.lower()
-    return any(t in lower for t in TARGET_AUTHORS)
+    return any(
+        lower == t[1:] if t.startswith("=") else t in lower for t in TARGET_AUTHORS
+    )
 
 
 def has_nfozzy(features):

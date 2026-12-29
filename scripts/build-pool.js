@@ -35,11 +35,13 @@ const TARGET_AUTHORS = [
     'tastywasps',
     'rothbauerw',
     'g5k',
+    'jpsalas',
+    '=burger', // leading "=" means exact name: plain "burger" also hits Burgereater289
 ];
 
 function matchesTargetAuthor(author) {
     const lower = author.toLowerCase();
-    return TARGET_AUTHORS.some((t) => lower.includes(t));
+    return TARGET_AUTHORS.some((t) => (t.startsWith('=') ? lower === t.slice(1) : lower.includes(t)));
 }
 
 function hasNfozzy(features) {

@@ -405,7 +405,7 @@ function renderPoolStatus() {
     const updated = dataUpdated
         ? ` Data updated ${dataUpdated.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}.`
         : '';
-    el('poolStatus').textContent = `${allTables.length} tables in the VPS database — ${getRandomCandidates().length} eligible for Random (nFozzy + VPW-family releases). Search reaches every table.${updated}`;
+    el('poolStatus').textContent = `${allTables.length} tables in the VPS database — ${getRandomCandidates().length} eligible for Random (nFozzy releases from approved authors). Search reaches every table.${updated}`;
 }
 
 el('skipPlayed').addEventListener('change', renderPoolStatus);
@@ -618,14 +618,14 @@ function buildHelperUrl() {
     return url;
 }
 
-function getCreditAuthors(t, joiner) {
-    const names = (t.matchedAuthors && t.matchedAuthors.length) ? t.matchedAuthors : (t.authors || []).slice(0, 3);
-    return names.join(joiner) || 'the community';
+// VPS lists the release author first.
+function getReleaseAuthor(t) {
+    return (t.authors || [])[0] || 'the community';
 }
 
 function buildChatMessage(t) {
     const mfgYear = t.manufacturer ? ` (${t.manufacturer}${t.year ? ' ' + t.year : ''})` : '';
-    const credit = (t.authors || [])[0] || 'the community'; // VPS lists the release author first
+    const credit = getReleaseAuthor(t);
     const link = series === 'custom' ? buildHelperUrl() : 'https://vpinhub.com/competition';
     return `This week's table is ${t.name}${mfgYear}! Released by ${credit}! Post Scores and Find the table at ${link}`;
 }
@@ -652,9 +652,9 @@ function buildDiscordMessage() {
     const romAuthor = (t.romOptions || []).find(r => r.romId === romSel);
 
     const themeText = (t.theme || []).join(' / ') || 'Pinball';
-    const creditAuthors = getCreditAuthors(t, ', ');
+    const releaseAuthor = getReleaseAuthor(t);
 
-    let intro = `Get ready to take on **${t.name} (${t.manufacturer || 'Unknown'}${t.year ? ' ' + t.year : ''})**! We're playing the fantastic release from **${creditAuthors}**${hasNfozzy(t) ? ', featuring nFozzy physics for a truly authentic feel' : ''}. Grab the flippers, learn the rules, and let's see who can rack up the biggest score and claim the number one spot on the leaderboards!`;
+    let intro = `Get ready to take on **${t.name} (${t.manufacturer || 'Unknown'}${t.year ? ' ' + t.year : ''})**! We're playing the fantastic release from **${releaseAuthor}**${hasNfozzy(t) ? ', featuring nFozzy physics for a truly authentic feel' : ''}. Grab the flippers, learn the rules, and let's see who can rack up the biggest score and claim the number one spot on the leaderboards!`;
 
     let lines = [];
     lines.push(`## ${emoji1} **NEW TOURNAMENT: ${t.name.toUpperCase()} (${(t.manufacturer || '').toUpperCase()}${t.year ? ' ' + t.year : ''})** ${emoji2}`);
