@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-10-04T18:53:10.806Z",
-  "count": 70,
+  "generatedAt": "2026-12-29T15:28:18.195Z",
+  "count": 93,
   "byTable": {
     "the goonies never say die pinball": {
       "table": "THE GOONIES NEVER SAY DIE PINBALL",
@@ -33,9 +33,9 @@
     "spider-man (vault edition)": {
       "table": "SPIDER-MAN (VAULT EDITION)",
       "competition": "Thursday Throwdown",
-      "period": "2/12/2026 - 2/19/2026",
-      "winner": "Major Drain",
-      "date": "2026-02-19"
+      "period": "11/12/2026 - 11/19/2026",
+      "winner": "Ed209",
+      "date": "2026-11-19"
     },
     "hardbody": {
       "table": "HARDBODY",
@@ -86,7 +86,7 @@
       "winner": "Colvert",
       "date": "2026-03-15"
     },
-    "lost in space (sega 1998) drjones comic-book edition": {
+    "lost in space": {
       "table": "Lost In Space (SEGA 1998) DrJones Comic-book Edition",
       "competition": "Thursday Throwdown",
       "period": "3/12/2026 - 3/19/2026",
@@ -491,6 +491,167 @@
       "period": "9/27/2026 - 10/4/2026",
       "winner": "shelshlock",
       "date": "2026-10-04"
+    },
+    "mf doom": {
+      "table": "MF Doom",
+      "competition": "Thursday Throwdown",
+      "period": "10/1/2026 - 10/8/2026",
+      "winner": "Autobott",
+      "date": "2026-10-08"
+    },
+    "heavy metal remastered": {
+      "table": "Heavy Metal Remastered ",
+      "competition": "Special When Lit",
+      "period": "10/4/2026 - 10/11/2026",
+      "winner": "lminimart",
+      "date": "2026-10-11"
+    },
+    "fathom": {
+      "table": "Fathom",
+      "competition": "Thursday Throwdown",
+      "period": "10/8/2026 - 10/15/2026",
+      "winner": "Autobott",
+      "date": "2026-10-15"
+    },
+    "popeye saves the earth": {
+      "table": "Popeye Saves the Earth",
+      "competition": "Special When Lit",
+      "period": "10/11/2026 - 10/18/2026",
+      "winner": "ED209",
+      "date": "2026-10-18"
+    },
+    "the exorcist": {
+      "table": "The Exorcist",
+      "competition": "Thursday Throwdown",
+      "period": "10/15/2026 - 10/22/2026",
+      "winner": "Autobott",
+      "date": "2026-10-22"
+    },
+    "scared stiff": {
+      "table": "Scared Stiff",
+      "competition": "Special When Lit",
+      "period": "10/18/2026 - 10/25/2026",
+      "winner": "Autobott",
+      "date": "2026-10-25"
+    },
+    "the fog": {
+      "table": "The Fog",
+      "competition": "Thursday Throwdown",
+      "period": "10/22/2026 - 10/29/2026",
+      "winner": "Autobott",
+      "date": "2026-10-29"
+    },
+    "halloween 1978-1981": {
+      "table": "Halloween 1978-1981",
+      "competition": "Special When Lit",
+      "period": "10/25/2026 - 11/1/2026",
+      "winner": "Tuttiweb1",
+      "date": "2026-11-01"
+    },
+    "the x files": {
+      "table": "THE X FILES",
+      "competition": "Thursday Throwdown",
+      "period": "10/29/2026 - 11/5/2026",
+      "winner": "Autobott",
+      "date": "2026-11-05"
+    },
+    "the walking dead (limited edition)": {
+      "table": "The Walking Dead (Limited Edition)",
+      "competition": "Special When Lit",
+      "period": "11/1/2026 - 11/8/2026",
+      "winner": "Autobott",
+      "date": "2026-11-08"
+    },
+    "dungeons & dragons": {
+      "table": "DUNGEONS & DRAGONS",
+      "competition": "Thursday Throwdown",
+      "period": "11/5/2026 - 11/12/2026",
+      "winner": "Ed209",
+      "date": "2026-11-12"
+    },
+    "genesis": {
+      "table": "GENESIS",
+      "competition": "Special When Lit",
+      "period": "11/8/2026 - 11/15/2026",
+      "winner": "shelshlock",
+      "date": "2026-11-15"
+    },
+    "class of 1812": {
+      "table": "CLASS OF 1812",
+      "competition": "Special When Lit",
+      "period": "11/15/2026 - 11/22/2026",
+      "winner": "ED209",
+      "date": "2026-11-22"
+    },
+    "indiana jones - the pinball adventure": {
+      "table": "INDIANA JONES - THE PINBALL ADVENTURE",
+      "competition": "Thursday Throwdown",
+      "period": "11/19/2026 - 11/26/2026",
+      "winner": "ED209",
+      "date": "2026-11-26"
+    },
+    "diner": {
+      "table": "Diner",
+      "competition": "Special When Lit",
+      "period": "11/22/2026 - 11/29/2026",
+      "winner": "Ed",
+      "date": "2026-11-29"
+    },
+    "earthshaker": {
+      "table": "Earthshaker",
+      "competition": "Thursday Throwdown",
+      "period": "11/26/2026 - 12/3/2026",
+      "winner": "lminimart",
+      "date": "2026-12-03"
+    },
+    "hollywood heat": {
+      "table": "Hollywood Heat",
+      "competition": "Special When Lit",
+      "period": "11/29/2026 - 12/6/2026",
+      "winner": "Autobott",
+      "date": "2026-12-06"
+    },
+    "transporter the rescue": {
+      "table": "Transporter the Rescue",
+      "competition": "Thursday Throwdown",
+      "period": "12/3/2026 - 12/10/2026",
+      "winner": "lminimart",
+      "date": "2026-12-10"
+    },
+    "laser war": {
+      "table": "Laser War",
+      "competition": "Special When Lit",
+      "period": "12/6/2026 - 12/13/2026",
+      "winner": "Ed-208",
+      "date": "2026-12-13"
+    },
+    "fish tales": {
+      "table": "Fish Tales",
+      "competition": "Thursday Throwdown",
+      "period": "12/10/2026 - 12/17/2026",
+      "winner": "ED-209",
+      "date": "2026-12-17"
+    },
+    "police force": {
+      "table": "Police Force",
+      "competition": "Special When Lit",
+      "period": "12/13/2026 - 12/20/2026",
+      "winner": "theBarkman",
+      "date": "2026-12-20"
+    },
+    "die hard trilogy": {
+      "table": "Die Hard Trilogy",
+      "competition": "Thursday Throwdown",
+      "period": "12/17/2026 - 12/24/2026",
+      "winner": "ED-209",
+      "date": "2026-12-24"
+    },
+    "a charlie brown christmas": {
+      "table": "A Charlie Brown Christmas",
+      "competition": "Special When Lit",
+      "period": "12/20/2026 - 12/27/2026",
+      "winner": "TheEternalGremmie",
+      "date": "2026-12-27"
     }
   }
 }
