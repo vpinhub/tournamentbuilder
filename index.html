@@ -203,6 +203,7 @@
         <div class="card-title">🎰 Pick a Table
             <div class="row">
                 <div class="checkbox-row"><input type="checkbox" id="skipPlayed" checked><label for="skipPlayed" style="text-transform:none; letter-spacing:0; opacity:1; font-size:1em; margin:0; color:var(--text-gray);">Skip already played</label></div>
+                <div class="checkbox-row"><input type="checkbox" id="nfozzyOnly"><label for="nfozzyOnly" style="text-transform:none; letter-spacing:0; opacity:1; font-size:1em; margin:0; color:var(--text-gray);">nFozzy only</label></div>
                 <button class="btn secondary" id="randomBtn">🎲 Random from pool</button>
             </div>
         </div>
@@ -395,10 +396,13 @@ async function loadPool() {
     }
 }
 
-// Tables the Random button may draw from, honouring "Skip already played".
+// Tables the Random button may draw from, honouring the two checkboxes.
 function getRandomCandidates() {
-    const pool = allTables.filter(t => t.inPool);
-    return el('skipPlayed').checked ? pool.filter(t => !getHistoryFor(t)) : pool;
+    const skipPlayed = el('skipPlayed').checked;
+    const nfozzyOnly = el('nfozzyOnly').checked;
+    return allTables.filter(t => t.inPool
+        && (!skipPlayed || !getHistoryFor(t))
+        && (!nfozzyOnly || hasNfozzy(t)));
 }
 
 function renderPoolStatus() {
@@ -409,6 +413,7 @@ function renderPoolStatus() {
 }
 
 el('skipPlayed').addEventListener('change', renderPoolStatus);
+el('nfozzyOnly').addEventListener('change', renderPoolStatus);
 
 document.querySelectorAll('.series-btn').forEach(btn => {
     btn.addEventListener('click', () => {
