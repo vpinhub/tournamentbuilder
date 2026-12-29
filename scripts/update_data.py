@@ -51,6 +51,10 @@ TARGET_AUTHORS = [
     "=burger",  # leading "=" means exact name: plain "burger" also hits Burgereater289
 ]
 
+# Lead authors (exact, lowercase) whose own VPX releases join the pool without
+# an nFozzy tag. Only used when a table has no approved nFozzy release.
+NFOZZY_EXEMPT_AUTHORS = {"jpsalas"}
+
 COMPETITION_LABELS = {
     "Special_When_Lit": "Special When Lit",
     "Thursday_Throwdown": "Thursday Throwdown",
@@ -92,6 +96,11 @@ def matches_target_author(author):
 
 def has_nfozzy(features):
     return any(re.search("nfozzy", f, re.IGNORECASE) for f in (features or []))
+
+
+def is_exempt_release(tf):
+    authors = tf.get("authors") or [""]
+    return tf.get("tableFormat") == "VPX" and authors[0].lower() in NFOZZY_EXEMPT_AUTHORS
 
 
 def matched_authors_of(authors):
@@ -196,6 +205,7 @@ def build_pool():
     tables = []
     for game in games:
         best_qualifying = None
+        best_exempt = None
         best_overall = None
         for tf in game.get("tableFiles") or []:
             s = score_release(tf)
@@ -206,7 +216,11 @@ def build_pool():
             ):
                 if best_qualifying is None or s > best_qualifying[0]:
                     best_qualifying = (s, tf)
+            elif is_exempt_release(tf):
+                if best_exempt is None or s > best_exempt[0]:
+                    best_exempt = (s, tf)
 
+        best_qualifying = best_qualifying or best_exempt
         chosen = best_qualifying or best_overall
         if chosen is None:  # no table files at all
             continue

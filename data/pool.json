@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:46:11.753Z",
+  "generatedAt": "2026-12-29T15:48:45.584Z",
   "sourceAuthors": [
     "vpinworkshop",
     "vpw",
@@ -18,7 +18,7 @@
     "=burger"
   ],
   "count": 2716,
-  "poolCount": 434,
+  "poolCount": 692,
   "tables": [
     {
       "tableId": "IMXP7bnaCD",
@@ -172,7 +172,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=HhMnyw53&releaseId=Saxn4nV9",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=HhMnyw53&fileType=table#Saxn4nV9",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "wECmHVbl9m",
@@ -443,7 +443,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=bafGvcae&releaseId=Gw5kOfmC",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=bafGvcae&fileType=table#Gw5kOfmC",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "-eBvpIjk0r",
@@ -477,7 +477,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=-eBvpIjk0r&releaseId=hVlzA-O1sw",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=-eBvpIjk0r&fileType=table#hVlzA-O1sw",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "o_7iDfCm",
@@ -632,7 +632,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=jJ-U4acSur&releaseId=YiXk8bsCV2",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=jJ-U4acSur&fileType=table#YiXk8bsCV2",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "pt56BoJ9UJ",
@@ -676,7 +676,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=pt56BoJ9UJ&releaseId=WdhuHU_Jvr",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=pt56BoJ9UJ&fileType=table#WdhuHU_Jvr",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "eHXaMJjh",
@@ -1570,7 +1570,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Wd7wxuMAw2&releaseId=PnDfsPuck_",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Wd7wxuMAw2&fileType=table#PnDfsPuck_",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "kGBkVb-v",
@@ -2110,7 +2110,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=FDc21ZJEP9&releaseId=TOF-LubuVs",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=FDc21ZJEP9&fileType=table#TOF-LubuVs",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "oeE2OvEi",
@@ -2894,7 +2894,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=_vo3Lsx9zg&releaseId=XmdDqX4Q35",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=_vo3Lsx9zg&fileType=table#XmdDqX4Q35",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "SEtRrHK_",
@@ -3768,7 +3768,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=9kjJEqftU6&releaseId=EQParLHs3z",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=9kjJEqftU6&fileType=table#EQParLHs3z",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "r6wdFK-nwk",
@@ -5622,7 +5622,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=7ptpBtAd&releaseId=Q9Wxt1m8",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=7ptpBtAd&fileType=table#Q9Wxt1m8",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "9xdGOmiAgI",
@@ -5665,7 +5665,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=9xdGOmiAgI&releaseId=KaF2NNWQSK",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=9xdGOmiAgI&fileType=table#KaF2NNWQSK",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "dhgyex0l",
@@ -6068,7 +6068,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=J29dz2tH&releaseId=VR_OIP_bc4",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=J29dz2tH&fileType=table#VR_OIP_bc4",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "tR2hSeVu_A",
@@ -6217,7 +6217,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=R6RD69ks&releaseId=6Fv2Qcc-m8",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=R6RD69ks&fileType=table#6Fv2Qcc-m8",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Yb7wHXAcQV",
@@ -6859,7 +6859,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=SDo4Nb9X&releaseId=vPZfotSL",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=SDo4Nb9X&fileType=table#vPZfotSL",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "9Paf7-CL",
@@ -7537,7 +7537,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=7vncUNvFIn&releaseId=2jDmmiFmjd",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=7vncUNvFIn&fileType=table#2jDmmiFmjd",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "EmwyaCL2K5",
@@ -11029,7 +11029,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=eD9wZiJWiv&releaseId=_4MReVnY_c",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=eD9wZiJWiv&fileType=table#_4MReVnY_c",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "q_KJTTqJ",
@@ -11633,7 +11633,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=2HTZbOMS&releaseId=SWmqz_QM",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=2HTZbOMS&fileType=table#SWmqz_QM",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "EjsYroU0",
@@ -11723,7 +11723,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=jjFeJ3bFcO&releaseId=jIVVrPsd-U",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=jjFeJ3bFcO&fileType=table#jIVVrPsd-U",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "e8BP9esu7y",
@@ -11916,7 +11916,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=MwQahqI_&releaseId=QTG8aid1",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=MwQahqI_&fileType=table#QTG8aid1",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "gaXAfDL7yA",
@@ -12428,7 +12428,7 @@
     },
     {
       "tableId": "GdeXiKED",
-      "releaseId": "fXNUcHqzJe",
+      "releaseId": "zxeJIYi3",
       "name": "Black & Reed",
       "manufacturer": "Inder",
       "year": 1975,
@@ -12439,32 +12439,35 @@
       "mpu": null,
       "type": "EM",
       "authors": [
-        "Ext2k",
         "JPSalas",
-        "TastyWasps"
+        "Loserman76",
+        "Pachecas",
+        "Pedator",
+        "Outhere",
+        "Leeoneil",
+        "Akiles50000"
       ],
       "matchedAuthors": [
-        "JPSalas",
-        "TastyWasps"
+        "JPSalas"
       ],
       "features": [
         "incl. B2S",
-        "VR",
-        "Mixed Reality",
-        "Hybrid"
+        "no ROM",
+        "LUT",
+        "DOF"
       ],
       "format": "VPX",
-      "version": "2.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/GdeXiKED_b2s_1647291909556.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/fXNUcHqzJe_1739444817494.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/zxeJIYi3_1757698276130.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=4413",
       "romId": null,
       "romAuthor": null,
       "romOptions": [],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=GdeXiKED&releaseId=fXNUcHqzJe",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=GdeXiKED&fileType=table#fXNUcHqzJe",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=GdeXiKED&releaseId=zxeJIYi3",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=GdeXiKED&fileType=table#zxeJIYi3",
+      "inPool": true
     },
     {
       "tableId": "1ZFzSEzm3C",
@@ -12551,7 +12554,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=atmZ8zPG&releaseId=srrepEVb",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=atmZ8zPG&fileType=table#srrepEVb",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "7M01q3g8uw",
@@ -13026,7 +13029,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=91XAmtrDdM&releaseId=FD7syId0L-",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=91XAmtrDdM&fileType=table#FD7syId0L-",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "QocAwukf",
@@ -13360,7 +13363,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=0c2uzW4tlo&releaseId=3PLqlmECFH",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=0c2uzW4tlo&fileType=table#3PLqlmECFH",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "PHa9hm6u",
@@ -13628,7 +13631,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=yA8Y5JX4py&releaseId=nDXqiBbhak",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=yA8Y5JX4py&fileType=table#nDXqiBbhak",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "VJ70ehDh",
@@ -14122,7 +14125,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=nmvKpB4Cb0&releaseId=mYkyk7ClE6",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=nmvKpB4Cb0&fileType=table#mYkyk7ClE6",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "1MvQpmXceC",
@@ -14255,7 +14258,7 @@
     },
     {
       "tableId": "0IrC6S2bwi",
-      "releaseId": "L6m7MREzV2",
+      "releaseId": "evrGskgKBK",
       "name": "BMX",
       "manufacturer": "Bally",
       "year": 1983,
@@ -14266,26 +14269,21 @@
       "mpu": null,
       "type": "SS",
       "authors": [
-        "HauntFreaks",
         "JPSalas",
         "Halen",
         "Pin-Pete",
-        "Mike DA Spike",
-        "DGrimmReaper"
+        "Mike DA Spike"
       ],
       "matchedAuthors": [
-        "HauntFreaks",
         "JPSalas"
       ],
       "features": [
-        "VR",
-        "Hybrid",
-        "FSS"
+        "LUT"
       ],
       "format": "VPX",
-      "version": "1.3",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/zur_cfzE-U_1713543784485.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/L6m7MREzV2_1719259533268.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/evrGskgKBK_1758108406715.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=335",
       "romId": "bmx",
       "romAuthor": "Destruk",
@@ -14301,9 +14299,9 @@
           "url": "https://pinballprimer.github.io/bmx_G48NB.html"
         }
       ],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=0IrC6S2bwi&releaseId=L6m7MREzV2",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=0IrC6S2bwi&fileType=table#L6m7MREzV2",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=0IrC6S2bwi&releaseId=evrGskgKBK",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=0IrC6S2bwi&fileType=table#evrGskgKBK",
+      "inPool": true
     },
     {
       "tableId": "0RtVShGUU9",
@@ -14345,7 +14343,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=0RtVShGUU9&releaseId=mFMtQFfnE4",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=0RtVShGUU9&fileType=table#mFMtQFfnE4",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "3Qz3bT5I4W",
@@ -15429,7 +15427,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=4c43WylSfy&releaseId=TufXBYTBVN",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=4c43WylSfy&fileType=table#TufXBYTBVN",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "BoIvpAQQPi",
@@ -15583,7 +15581,7 @@
     },
     {
       "tableId": "9CtvDBsLmj",
-      "releaseId": "lSz5Sccejh",
+      "releaseId": "jp01AIIq8P",
       "name": "Brave Team",
       "manufacturer": "Inder",
       "year": 1985,
@@ -15593,27 +15591,24 @@
       "mpu": null,
       "type": "SS",
       "authors": [
-        "Ext2k",
         "JPSalas",
-        "Akiles50000",
         "Nestor",
         "Pedator",
-        "TastyWasps"
+        "Akiles50000",
+        "Destruk"
       ],
       "matchedAuthors": [
-        "JPSalas",
-        "TastyWasps"
+        "JPSalas"
       ],
       "features": [
-        "VR",
         "incl. B2S",
-        "Hybrid",
-        "Mixed Reality"
+        "SSF",
+        "LUT"
       ],
       "format": "VPX",
-      "version": "2.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/jFocAWyBLe_1731493991729.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/lSz5Sccejh_1740399275884.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/jp01AIIq8P_1770753221663.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=4480",
       "romId": "brvteam",
       "romAuthor": "Destruk",
@@ -15624,9 +15619,9 @@
         }
       ],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=9CtvDBsLmj&releaseId=lSz5Sccejh",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=9CtvDBsLmj&fileType=table#lSz5Sccejh",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=9CtvDBsLmj&releaseId=jp01AIIq8P",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=9CtvDBsLmj&fileType=table#jp01AIIq8P",
+      "inPool": true
     },
     {
       "tableId": "MhvK7IGLl5",
@@ -16856,7 +16851,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=R350bsxL83&releaseId=F7NPQc3KoS",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=R350bsxL83&fileType=table#F7NPQc3KoS",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "K9B7Om9M",
@@ -18292,7 +18287,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=pYUzDR_B_L&releaseId=sGNvMGFmFo",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=pYUzDR_B_L&fileType=table#sGNvMGFmFo",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "ZH8wAKxh05",
@@ -18532,7 +18527,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=pz1l82m-Sw&releaseId=dBC9KE9OV0",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=pz1l82m-Sw&fileType=table#dBC9KE9OV0",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "hw8c55mW",
@@ -18809,7 +18804,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=C4q4-3QD&releaseId=6Sl4iLzz",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=C4q4-3QD&fileType=table#6Sl4iLzz",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "d4-AqRlS",
@@ -19113,7 +19108,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=c_Lv7XBz-X&releaseId=IHc0Cws_ye",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=c_Lv7XBz-X&fileType=table#IHc0Cws_ye",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "FUzGivQNBU",
@@ -19554,7 +19549,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=76Q4a8MN&releaseId=ecY3qBdR",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=76Q4a8MN&fileType=table#ecY3qBdR",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "WHS3snE9",
@@ -19604,7 +19599,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=WHS3snE9&releaseId=4hb7AVjh",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=WHS3snE9&fileType=table#4hb7AVjh",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "8m388EijHd",
@@ -19638,11 +19633,11 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=8m388EijHd&releaseId=LYINmkoA8W",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=8m388EijHd&fileType=table#LYINmkoA8W",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "513wiTiu",
-      "releaseId": "az33FXuy",
+      "releaseId": "PwWTEn6x",
       "name": "Charlie's Angels",
       "manufacturer": "Gottlieb",
       "year": 1978,
@@ -19653,23 +19648,21 @@
       "mpu": "Gottlieb System 1",
       "type": "SS",
       "authors": [
-        "iDigStuff",
+        "JPSalas",
         "Carlos Guizzo",
-        "JPSalas"
+        "Inkochnito",
+        "Arngrim"
       ],
       "matchedAuthors": [
-        "iDigStuff",
         "JPSalas"
       ],
       "features": [
-        "SSF",
-        "Music",
-        "MOD"
+        "LUT"
       ],
       "format": "VPX",
-      "version": "2.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/iarZ3vIwrv_1754514268673.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/1e754143c46cb74664d228132be637bc_table_1638093698129.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/513wiTiu_table_1663527859935.webp",
       "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=492",
       "romId": null,
       "romAuthor": null,
@@ -19680,9 +19673,9 @@
           "url": "https://pinballprimer.github.io/charliesangels_G5Woz.html"
         }
       ],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=513wiTiu&releaseId=az33FXuy",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=513wiTiu&fileType=table#az33FXuy",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=513wiTiu&releaseId=PwWTEn6x",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=513wiTiu&fileType=table#PwWTEn6x",
+      "inPool": true
     },
     {
       "tableId": "yxmGmEGyFk",
@@ -19730,7 +19723,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=yxmGmEGyFk&releaseId=0gVdHuUWOb",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=yxmGmEGyFk&fileType=table#0gVdHuUWOb",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "-0P4p3imJs",
@@ -19767,7 +19760,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=-0P4p3imJs&releaseId=o94eG8gRJ3",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=-0P4p3imJs&fileType=table#o94eG8gRJ3",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "EZqKpO9f",
@@ -19813,7 +19806,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=EZqKpO9f&releaseId=aJTA2U8h",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=EZqKpO9f&fileType=table#aJTA2U8h",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "ZDHIUb-iHE",
@@ -19850,7 +19843,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=ZDHIUb-iHE&releaseId=4k-2HQOtJM",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=ZDHIUb-iHE&fileType=table#4k-2HQOtJM",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "wM2zN7_C",
@@ -20612,7 +20605,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Mgmz9O_eVo&releaseId=husGvs--_j",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Mgmz9O_eVo&fileType=table#husGvs--_j",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "1vdCK_Sfpo",
@@ -20838,7 +20831,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=x_PRfoss&releaseId=f2kVMXHx",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=x_PRfoss&fileType=table#f2kVMXHx",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "WPVS_tQyvX",
@@ -21554,7 +21547,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=a8L40CbIyS&releaseId=BxvlR9YrKR",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=a8L40CbIyS&fileType=table#BxvlR9YrKR",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Jln7EWLvVx",
@@ -21719,7 +21712,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=L6lldK8q7h&releaseId=tWxgKel3BQ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=L6lldK8q7h&fileType=table#tWxgKel3BQ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "o2BxyM3XlH",
@@ -21850,7 +21843,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=STevopwI5I&releaseId=MxYaBP7Vom",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=STevopwI5I&fileType=table#MxYaBP7Vom",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "iL35qaptGi",
@@ -22520,7 +22513,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=QIpFaSOa&releaseId=lzfmGCpU",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=QIpFaSOa&fileType=table#lzfmGCpU",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "s-uWDUDM",
@@ -22850,7 +22843,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=0wTDVrZzLB&releaseId=ZHX93Hjge3",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=0wTDVrZzLB&fileType=table#ZHX93Hjge3",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "GDwDSieU",
@@ -23000,7 +22993,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=_EnIegJR&releaseId=KeJ-pS3E",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=_EnIegJR&fileType=table#KeJ-pS3E",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "F1cLp-7zCv",
@@ -23211,7 +23204,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=n0ZY_Wow&releaseId=6POqnbTf",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=n0ZY_Wow&fileType=table#6POqnbTf",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "p0dcFpE3",
@@ -23628,7 +23621,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=LNd_JUn_&releaseId=LAxl5M9f",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=LNd_JUn_&fileType=table#LAxl5M9f",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "VCqlQCyMqn",
@@ -23675,7 +23668,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=VCqlQCyMqn&releaseId=IbxhSMtlDW",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=VCqlQCyMqn&fileType=table#IbxhSMtlDW",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "mNu9wwB8Tk",
@@ -24189,7 +24182,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=YfwtEdJm&releaseId=ZaVElBnx",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=YfwtEdJm&fileType=table#ZaVElBnx",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "jsdvtrfqJR",
@@ -24429,7 +24422,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=H9itrq1vOS&releaseId=XlkcKBd1vm",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=H9itrq1vOS&fileType=table#XlkcKBd1vm",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "gQRBUSML",
@@ -26880,7 +26873,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=pI6kDPwcDT&releaseId=dzVmTBQejX",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=pI6kDPwcDT&fileType=table#dzVmTBQejX",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Zp3PEjJN8P",
@@ -27225,7 +27218,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=pfpSUvBN&releaseId=W2O2IpMHYf",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=pfpSUvBN&fileType=table#W2O2IpMHYf",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "qCzOnsXD97",
@@ -27337,7 +27330,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=67VTyZYe&releaseId=3okr-FRI",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=67VTyZYe&fileType=table#3okr-FRI",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "bv6-Pq_lWC",
@@ -27946,7 +27939,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=uEICxkSaR8&releaseId=3ukBNGX9zq",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=uEICxkSaR8&fileType=table#3ukBNGX9zq",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "gHt3hmMC",
@@ -28042,7 +28035,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=tNFmkFDglJ&releaseId=bLhlWP_Msc",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=tNFmkFDglJ&fileType=table#bLhlWP_Msc",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "mdLDO5s7",
@@ -30628,7 +30621,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=dY4UgI9M&releaseId=YkGaSy1Y",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=dY4UgI9M&fileType=table#YkGaSy1Y",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "hJj6PMHAPm",
@@ -31905,7 +31898,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=pmYQ11-U&releaseId=EPqSRnCC",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=pmYQ11-U&fileType=table#EPqSRnCC",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "2kGICARX",
@@ -33996,7 +33989,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=0MM1sUE2&releaseId=5KweDoFN",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=0MM1sUE2&fileType=table#5KweDoFN",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "V9Fim4K7Y2",
@@ -34044,7 +34037,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=V9Fim4K7Y2&releaseId=9k38chYycL",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=V9Fim4K7Y2&fileType=table#9k38chYycL",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "NLwbgKjI6Y",
@@ -34457,7 +34450,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=R5b9h7ZsjZ&releaseId=U-OQxYQ8z_",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=R5b9h7ZsjZ&fileType=table#U-OQxYQ8z_",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "fnytSHH1CQ",
@@ -35181,7 +35174,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=G9IYSxKW&releaseId=6akT02Lq",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=G9IYSxKW&fileType=table#6akT02Lq",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "AYGICKmD",
@@ -35258,7 +35251,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=eKx4rktS&releaseId=sr2RAaJp",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=eKx4rktS&fileType=table#sr2RAaJp",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "-RdvUb2Z",
@@ -35304,7 +35297,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=-RdvUb2Z&releaseId=lu90hcDV",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=-RdvUb2Z&fileType=table#lu90hcDV",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "n5Cybri-",
@@ -36175,7 +36168,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=-y7tj2TZ&releaseId=fKFw0GWT",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=-y7tj2TZ&fileType=table#fKFw0GWT",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "2OP1b0yoUV",
@@ -36312,7 +36305,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=3D-29Luj&releaseId=4Ym54_QJ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=3D-29Luj&fileType=table#4Ym54_QJ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "2GTQfKUQFn",
@@ -36602,7 +36595,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=7RR2JvtLBi&releaseId=tYVJw6Tv-v",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=7RR2JvtLBi&fileType=table#tYVJw6Tv-v",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "NkGC6U3S",
@@ -37026,7 +37019,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=abkBzSSA&releaseId=yWHXZuV3",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=abkBzSSA&fileType=table#yWHXZuV3",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "NWlMTRAu",
@@ -38583,7 +38576,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=ILvMU6RB&releaseId=cWmQ_-7E",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=ILvMU6RB&fileType=table#cWmQ_-7E",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "u7vjM3zxan",
@@ -38619,7 +38612,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=u7vjM3zxan&releaseId=YmX7gb0aEF",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=u7vjM3zxan&fileType=table#YmX7gb0aEF",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "8vQJNz1Xqs",
@@ -38786,7 +38779,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=JKjuMFM0Dk&releaseId=ntmEJgITsu",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=JKjuMFM0Dk&fileType=table#ntmEJgITsu",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "CDDUz9NN",
@@ -38924,7 +38917,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=P_SjStAqsa&releaseId=Olks0sZmbB",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=P_SjStAqsa&fileType=table#Olks0sZmbB",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "SuldftIc",
@@ -39052,7 +39045,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=BeZLx0uswb&releaseId=1kagmDF3za",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=BeZLx0uswb&fileType=table#1kagmDF3za",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Z-5mREtoby",
@@ -39094,7 +39087,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Z-5mREtoby&releaseId=u13hTSjuAM",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Z-5mREtoby&fileType=table#u13hTSjuAM",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "kqzQ9sFjOZ",
@@ -39359,7 +39352,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=JyymjSp3&releaseId=Puib74r9",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=JyymjSp3&fileType=table#Puib74r9",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "hU_KhgaO3K",
@@ -39538,7 +39531,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=MCkm6ewVS6&releaseId=VBzYN64cBe",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=MCkm6ewVS6&fileType=table#VBzYN64cBe",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "gXbXSM2U",
@@ -39627,7 +39620,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=VQL0ZO5r&releaseId=xnERF6GU",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=VQL0ZO5r&fileType=table#xnERF6GU",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "4Js0x7ElNW",
@@ -41332,7 +41325,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=3U_RONDg&releaseId=k9dcjq9a",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=3U_RONDg&fileType=table#k9dcjq9a",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Bw6ZlNw5ut",
@@ -43929,7 +43922,7 @@
     },
     {
       "tableId": "QUpU0r4n",
-      "releaseId": "x1rx7tHdf1",
+      "releaseId": "Xq0ix4wk",
       "name": "Harley-Davidson",
       "manufacturer": "Bally",
       "year": 1991,
@@ -43940,21 +43933,24 @@
       "mpu": "Williams WPC (Alpha Numeric)",
       "type": "SS",
       "authors": [
-        "Draifet",
-        "HauntFreaks",
-        "Siggi",
         "JPSalas",
-        "StrangeLeo72"
+        "Siggi",
+        "Draifet",
+        "StrangeLeo72",
+        "Deadmanworking"
       ],
       "matchedAuthors": [
-        "HauntFreaks",
         "JPSalas"
       ],
-      "features": [],
+      "features": [
+        "FastFlips",
+        "SSF",
+        "LUT"
+      ],
       "format": "VPX",
-      "version": "1.0.2",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/QUpU0r4n_b2s_1661041941650.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/d85eeb3ddb2831d80e0f1baaac14244f_b2s_1638093732390.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/Xq0ix4wk_1757626926101.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=1126",
       "romId": "hd_l3",
       "romAuthor": "Destruk",
@@ -43974,9 +43970,9 @@
           "url": "https://pinballprimer.github.io/harleystern_G56lO.html"
         }
       ],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=QUpU0r4n&releaseId=x1rx7tHdf1",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=QUpU0r4n&fileType=table#x1rx7tHdf1",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=QUpU0r4n&releaseId=Xq0ix4wk",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=QUpU0r4n&fileType=table#Xq0ix4wk",
+      "inPool": true
     },
     {
       "tableId": "uqQf4JxRwZ",
@@ -44387,7 +44383,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=XrQKC4kV&releaseId=BF8sZmlC",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=XrQKC4kV&fileType=table#BF8sZmlC",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "pNWH23LD",
@@ -44541,7 +44537,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=qE3mH_hY&releaseId=M0DJrzKv",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=qE3mH_hY&fileType=table#M0DJrzKv",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "8Q9IKDXyPZ",
@@ -45206,7 +45202,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=I0q3n86B&releaseId=ZOX21hkD",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=I0q3n86B&fileType=table#ZOX21hkD",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "17DoHe3E",
@@ -45331,7 +45327,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=oic4w_1ws7&releaseId=soQGNz9jHc",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=oic4w_1ws7&fileType=table#soQGNz9jHc",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "PSTkk55Q",
@@ -45958,7 +45954,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=1DlyFpRHSv&releaseId=OJu4IsZz3h",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=1DlyFpRHSv&fileType=table#OJu4IsZz3h",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "8aVmENVL",
@@ -46557,7 +46553,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=6yzr39AqPG&releaseId=Ia5uZHORtI",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=6yzr39AqPG&fileType=table#Ia5uZHORtI",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "EYn3hi-ttS",
@@ -46671,7 +46667,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=xOtlasZL&releaseId=heVQ67JQ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=xOtlasZL&fileType=table#heVQ67JQ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "FAIXCw4qJk",
@@ -47419,7 +47415,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=VLhBMwTS&releaseId=BUrtz6Uk",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=VLhBMwTS&fileType=table#BUrtz6Uk",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "0QNPnLN0",
@@ -48817,7 +48813,7 @@
     },
     {
       "tableId": "ptWmhkW0",
-      "releaseId": "Tl1WRb12ny",
+      "releaseId": "tITJLLE9",
       "name": "Iron Maiden",
       "manufacturer": "Stern",
       "year": 1982,
@@ -48829,23 +48825,20 @@
       "mpu": "Stern M-200 MPU",
       "type": "SS",
       "authors": [
-        "RajoJoey",
-        "UnclePaulie",
-        "Rawd",
-        "Rascal",
-        "JPSalas"
+        "JPSalas",
+        "Destruk",
+        "Carlos Guizzo"
       ],
       "matchedAuthors": [
-        "UnclePaulie",
         "JPSalas"
       ],
       "features": [
-        "VR"
+        "LUT"
       ],
       "format": "VPX",
-      "version": "1.0.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/RYYrqN3-uP_1731663888022.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/ptWmhkW0_table_1651232876383.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/tITJLLE9_1758112439209.webp",
       "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=1270",
       "romId": "ironmaid",
       "romAuthor": "Destruk",
@@ -48861,9 +48854,9 @@
           "url": "https://pinballprimer.github.io/ironmaiden_G4yZN.html"
         }
       ],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=ptWmhkW0&releaseId=Tl1WRb12ny",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=ptWmhkW0&fileType=table#Tl1WRb12ny",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=ptWmhkW0&releaseId=tITJLLE9",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=ptWmhkW0&fileType=table#tITJLLE9",
+      "inPool": true
     },
     {
       "tableId": "zwA_0J_vMT",
@@ -49826,7 +49819,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=IlZh5lUD&releaseId=ZGOtLBs6vS",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=IlZh5lUD&fileType=table#ZGOtLBs6vS",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "hChOFD7XQW",
@@ -49863,7 +49856,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=hChOFD7XQW&releaseId=QOEXAUHf6D",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=hChOFD7XQW&fileType=table#QOEXAUHf6D",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "8n0JfN60te",
@@ -49900,7 +49893,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=8n0JfN60te&releaseId=IKEFJ-i69G",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=8n0JfN60te&fileType=table#IKEFJ-i69G",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "tAkDv0ge",
@@ -51350,7 +51343,7 @@
     },
     {
       "tableId": "hWUnetMt",
-      "releaseId": "rKNnIjoVU8",
+      "releaseId": "csOBl5Zu",
       "name": "Jolly Park",
       "manufacturer": "Spinball S.A.L.",
       "year": 1996,
@@ -51361,29 +51354,27 @@
       "mpu": null,
       "type": "SS",
       "authors": [
-        "Ext2k",
-        "TastyWasps",
         "JPSalas",
         "Dark",
         "Destruk",
         "Gerrit",
         "Gaston",
         "Akiles50000",
-        "Arngrim"
+        "Arngrim",
+        "TAB"
       ],
       "matchedAuthors": [
-        "TastyWasps",
         "JPSalas"
       ],
       "features": [
-        "VR",
         "LUT",
-        "Mixed Reality"
+        "SSF",
+        "DOF"
       ],
       "format": "VPX",
-      "version": "2.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/BC3PY51D1s_1709544839939.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/rKNnIjoVU8_1707433252277.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/csOBl5Zu_1757627051770.webp",
       "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=4618",
       "romId": "jolypark",
       "romAuthor": "Destruk",
@@ -51394,9 +51385,9 @@
         }
       ],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=hWUnetMt&releaseId=rKNnIjoVU8",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=hWUnetMt&fileType=table#rKNnIjoVU8",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=hWUnetMt&releaseId=csOBl5Zu",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=hWUnetMt&fileType=table#csOBl5Zu",
+      "inPool": true
     },
     {
       "tableId": "c8__Do9MJV",
@@ -51616,7 +51607,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=id3psEgciP&releaseId=vQjLGEld0D",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=id3psEgciP&fileType=table#vQjLGEld0D",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "SMWmZjvV",
@@ -51652,7 +51643,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=SMWmZjvV&releaseId=0oWtEKJP",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=SMWmZjvV&fileType=table#0oWtEKJP",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "yIzKdXh4vF",
@@ -51697,7 +51688,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=yIzKdXh4vF&releaseId=OCpeW-vQIW",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=yIzKdXh4vF&fileType=table#OCpeW-vQIW",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "EMCfahb7",
@@ -51742,7 +51733,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=EMCfahb7&releaseId=JSd2NV7M",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=EMCfahb7&fileType=table#JSd2NV7M",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "nu50f2Mg",
@@ -51828,11 +51819,11 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=xi76Mqlg9Y&releaseId=2w5fD4mMTU",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=xi76Mqlg9Y&fileType=table#2w5fD4mMTU",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "q8GzR2bQ",
-      "releaseId": "5qJl2zCsX1",
+      "releaseId": "PiP6Dgy5",
       "name": "JP's Friday the 13th",
       "manufacturer": "Original",
       "year": 2021,
@@ -51843,40 +51834,40 @@
       "mpu": null,
       "type": "SS",
       "authors": [
-        "TeamTuga",
-        "Pedro Pires",
-        "pedroperes02",
-        "JoePicasso",
-        "JoePicasso",
-        "Mario",
-        "JPSalas"
+        "JPSalas",
+        "Godisnothere",
+        "Chucky",
+        "Springjack",
+        "Mrjcrane",
+        "Arngrim",
+        "Senseless"
       ],
       "matchedAuthors": [
-        "JoePicasso",
-        "JoePicasso",
         "JPSalas"
       ],
       "features": [
-        "MOD",
-        "incl. PuP",
-        "Adult"
+        "incl. B2S",
+        "incl. Art",
+        "Music",
+        "LUT",
+        "DOF"
       ],
       "format": "VPX",
-      "version": "4.0.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/q8GzR2bQ_b2s_1696944869220.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/undefined_table_1678648046293.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/q8GzR2bQ_table_1698319837096.webp",
       "ipdbUrl": null,
       "romId": null,
       "romAuthor": null,
       "romOptions": [],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=q8GzR2bQ&releaseId=5qJl2zCsX1",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=q8GzR2bQ&fileType=table#5qJl2zCsX1",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=q8GzR2bQ&releaseId=PiP6Dgy5",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=q8GzR2bQ&fileType=table#PiP6Dgy5",
+      "inPool": true
     },
     {
       "tableId": "4Rkn0Owa",
-      "releaseId": "XeCQBoZNbO",
+      "releaseId": "BQ_20OCc",
       "name": "JP's Ghostbusters Slimer",
       "manufacturer": "Original",
       "year": 2017,
@@ -51887,35 +51878,32 @@
       "mpu": null,
       "type": "SS",
       "authors": [
-        "GtecArcade",
         "JPSalas",
-        "ZandysArcade",
-        "Nesta78",
-        "Marcobus2005",
-        "Cliffy",
-        "Nagaidevil"
+        "Pmax65",
+        "Arngrim",
+        "Nappis"
       ],
       "matchedAuthors": [
-        "JPSalas",
-        "ZandysArcade"
+        "JPSalas"
       ],
       "features": [
-        "incl. PuP",
-        "incl. Art",
-        "incl. Video"
+        "Music",
+        "FlexDMD",
+        "LUT",
+        "DOF"
       ],
       "format": "VPX",
-      "version": "1.0.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/4ECa6_nRur_1746170000712.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/XeCQBoZNbO_1746170115344.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/BQ_20OCc_1746169929615.webp",
       "ipdbUrl": null,
       "romId": null,
       "romAuthor": null,
       "romOptions": [],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=4Rkn0Owa&releaseId=XeCQBoZNbO",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=4Rkn0Owa&fileType=table#XeCQBoZNbO",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=4Rkn0Owa&releaseId=BQ_20OCc",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=4Rkn0Owa&fileType=table#BQ_20OCc",
+      "inPool": true
     },
     {
       "tableId": "GY0RQnml",
@@ -51965,7 +51953,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=GY0RQnml&releaseId=hTpE8uT3",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=GY0RQnml&fileType=table#hTpE8uT3",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "ltrFOhE0",
@@ -52007,7 +51995,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=ltrFOhE0&releaseId=O69JWo8n",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=ltrFOhE0&fileType=table#O69JWo8n",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "8_XsMlns",
@@ -52050,7 +52038,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=8_XsMlns&releaseId=snaVyo-y",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=8_XsMlns&fileType=table#snaVyo-y",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "xdbQS4R-",
@@ -52145,7 +52133,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=kb8PmIUpX6&releaseId=P-R9a8GPd1",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=kb8PmIUpX6&fileType=table#P-R9a8GPd1",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "12njfwjI",
@@ -52190,7 +52178,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=12njfwjI&releaseId=RS8rIAuG",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=12njfwjI&fileType=table#RS8rIAuG",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "wdUEBhIi",
@@ -52244,7 +52232,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=wdUEBhIi&releaseId=mqN6b0Ls",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=wdUEBhIi&fileType=table#mqN6b0Ls",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "w2p3HOPz",
@@ -52332,7 +52320,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=sDB32gFe&releaseId=4n_WCwJ3",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=sDB32gFe&fileType=table#4n_WCwJ3",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Pn4Qv448",
@@ -52380,7 +52368,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Pn4Qv448&releaseId=hMM0J00w",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Pn4Qv448&fileType=table#hMM0J00w",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "niv7yFp9",
@@ -52419,7 +52407,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=niv7yFp9&releaseId=IKK_dLXD",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=niv7yFp9&fileType=table#IKK_dLXD",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "fFQCNbNK",
@@ -52508,7 +52496,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=tXARdeGR&releaseId=dsBoVTGj",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=tXARdeGR&fileType=table#dsBoVTGj",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "xP5horYc",
@@ -52556,7 +52544,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=xP5horYc&releaseId=5nBoxs6g",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=xP5horYc&fileType=table#5nBoxs6g",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "_8wsc4AY",
@@ -52591,7 +52579,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=_8wsc4AY&releaseId=ChQLTP9w",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=_8wsc4AY&fileType=table#ChQLTP9w",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "gyhULWKc",
@@ -52633,7 +52621,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=gyhULWKc&releaseId=GAqfmxLp",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=gyhULWKc&fileType=table#GAqfmxLp",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "j9F71ZEC",
@@ -52742,7 +52730,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Ws7aL7yM&releaseId=u2JkAJ_T",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Ws7aL7yM&fileType=table#u2JkAJ_T",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "3cxx1oTt",
@@ -52793,7 +52781,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=3cxx1oTt&releaseId=q8ac-RuR",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=3cxx1oTt&fileType=table#q8ac-RuR",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "YjT7iujj",
@@ -52836,7 +52824,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=YjT7iujj&releaseId=dDnr4zRQ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=YjT7iujj&fileType=table#dDnr4zRQ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "mO7TA5PdG1",
@@ -52881,7 +52869,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=mO7TA5PdG1&releaseId=V6g122anes",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=mO7TA5PdG1&fileType=table#V6g122anes",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "tQwyafuX",
@@ -52935,7 +52923,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=tQwyafuX&releaseId=le_Kyjk2",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=tQwyafuX&fileType=table#le_Kyjk2",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "pJTFuysZRR",
@@ -52971,7 +52959,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=pJTFuysZRR&releaseId=ioROfNkcRD",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=pJTFuysZRR&fileType=table#ioROfNkcRD",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "jZ9BEzitrV",
@@ -53009,7 +52997,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=jZ9BEzitrV&releaseId=HIykvJBUPh",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=jZ9BEzitrV&fileType=table#HIykvJBUPh",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "RRod5gPdAb",
@@ -53063,7 +53051,7 @@
     },
     {
       "tableId": "cJTNDux9",
-      "releaseId": "RM3ShjGJ9A",
+      "releaseId": "-LlXI-uo",
       "name": "JP's WOW Monopoly",
       "manufacturer": "Original",
       "year": 2015,
@@ -53075,7 +53063,6 @@
       "mpu": null,
       "type": "SS",
       "authors": [
-        "Icepinball",
         "JPSalas",
         "PacDude",
         "Arngrim",
@@ -53086,22 +53073,22 @@
         "Rothbauerw"
       ],
       "features": [
-        "VR",
-        "MOD",
-        "Hybrid"
+        "SSF",
+        "LUT",
+        "DOF"
       ],
       "format": "VPX",
-      "version": "1.0.1",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/54011a53116be582378c3aec364d3112_b2s_1638093768457.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/RM3ShjGJ9A_1726238456452.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/-LlXI-uo_1757462294147.webp",
       "ipdbUrl": null,
       "romId": null,
       "romAuthor": null,
       "romOptions": [],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=cJTNDux9&releaseId=RM3ShjGJ9A",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=cJTNDux9&fileType=table#RM3ShjGJ9A",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=cJTNDux9&releaseId=-LlXI-uo",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=cJTNDux9&fileType=table#-LlXI-uo",
+      "inPool": true
     },
     {
       "tableId": "jZeerv9s",
@@ -53141,7 +53128,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=jZeerv9s&releaseId=UGRiDKsI",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=jZeerv9s&fileType=table#UGRiDKsI",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "D_Z9ka08",
@@ -53374,7 +53361,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=nQzk68HrJ_&releaseId=DzGLoTOEoN",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=nQzk68HrJ_&fileType=table#DzGLoTOEoN",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "4acgTyj_EH",
@@ -55151,7 +55138,7 @@
     },
     {
       "tableId": "AMx88HJ9",
-      "releaseId": "Kcr__s4a",
+      "releaseId": "g3Fz-fIhLl",
       "name": "King Kong",
       "manufacturer": "LTD do Brasil",
       "year": 1978,
@@ -55162,15 +55149,21 @@
       "mpu": null,
       "type": "SS",
       "authors": [
+        "JPSalas",
         "Mfuegemann",
         "Carlos Guizzo"
       ],
-      "matchedAuthors": [],
-      "features": [],
+      "matchedAuthors": [
+        "JPSalas"
+      ],
+      "features": [
+        "MOD",
+        "no ROM"
+      ],
       "format": "VPX",
-      "version": "1.1",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/4e5b90abf050d0b0b579326e50023f1d_b2s_1638093740819.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/4e5b90abf050d0b0b579326e50023f1d_table_1638093698295.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/g3Fz-fIhLl_1791956047.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=5894",
       "romId": "kkongltd",
       "romAuthor": "CarnyPriest",
@@ -55181,9 +55174,9 @@
         }
       ],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=AMx88HJ9&releaseId=Kcr__s4a",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=AMx88HJ9&fileType=table#Kcr__s4a",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=AMx88HJ9&releaseId=g3Fz-fIhLl",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=AMx88HJ9&fileType=table#g3Fz-fIhLl",
+      "inPool": true
     },
     {
       "tableId": "OAlEgGPfRy",
@@ -55721,7 +55714,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=FDS9PxhrfK&releaseId=K0VU9ALAkz",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=FDS9PxhrfK&fileType=table#K0VU9ALAkz",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "h_3PJfkHV-",
@@ -56369,7 +56362,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=gkbqFrgRR0&releaseId=rGntrHV3bg",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=gkbqFrgRR0&fileType=table#rGntrHV3bg",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "O8BYvqQw98",
@@ -56798,7 +56791,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=sElJa1Np&releaseId=Msbi1r7g",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=sElJa1Np&fileType=table#Msbi1r7g",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "tuw5QclV",
@@ -56905,7 +56898,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=frbN6KC0aT&releaseId=zG8bQ-hVD-",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=frbN6KC0aT&fileType=table#zG8bQ-hVD-",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "tmrmg3-C",
@@ -56941,7 +56934,7 @@
     },
     {
       "tableId": "EEfGrLOOuL",
-      "releaseId": "JtMvaMQxxM",
+      "releaseId": "ncXXeLm8Nc",
       "name": "Lap by Lap",
       "manufacturer": "Inder",
       "year": 1986,
@@ -56952,22 +56945,23 @@
       "mpu": null,
       "type": "SS",
       "authors": [
-        "Ext2k",
         "JPSalas",
-        "TastyWasps"
+        "Adrian",
+        "Destruk",
+        "Gaston",
+        "Inkochnito",
+        "Pedator"
       ],
       "matchedAuthors": [
-        "JPSalas",
-        "TastyWasps"
+        "JPSalas"
       ],
       "features": [
-        "incl. B2S",
-        "VR"
+        "LUT"
       ],
       "format": "VPX",
-      "version": "1.0.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/undefined_b2s_1653505039861.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/EEfGrLOOuL_table_1701210015171.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/undefined_table_1653504936126.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=4098",
       "romId": "lapbylap",
       "romAuthor": "Destruk",
@@ -56978,9 +56972,9 @@
         }
       ],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=EEfGrLOOuL&releaseId=JtMvaMQxxM",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=EEfGrLOOuL&fileType=table#JtMvaMQxxM",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=EEfGrLOOuL&releaseId=ncXXeLm8Nc",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=EEfGrLOOuL&fileType=table#ncXXeLm8Nc",
+      "inPool": true
     },
     {
       "tableId": "TdRM9Idx",
@@ -58160,7 +58154,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=W1JOjl6A&releaseId=5s83IL1A",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=W1JOjl6A&fileType=table#5s83IL1A",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "ykFYFC3j",
@@ -58447,7 +58441,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=fMOijf7_HI&releaseId=iuANcKbXpZ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=fMOijf7_HI&fileType=table#iuANcKbXpZ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "QVRXwWbB",
@@ -58978,7 +58972,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=rmRgdvWw&releaseId=vmScbqIN",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=rmRgdvWw&fileType=table#vmScbqIN",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "R-G5Dg1o",
@@ -59190,7 +59184,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=L1hV72Qj&releaseId=asi2XTcY",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=L1hV72Qj&fileType=table#asi2XTcY",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "vbdzEVAI",
@@ -59315,7 +59309,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=i1XCI_zmEH&releaseId=euz4D0qwxF",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=i1XCI_zmEH&fileType=table#euz4D0qwxF",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "qioD1PKa",
@@ -59364,7 +59358,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=qioD1PKa&releaseId=_LS_-hP_",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=qioD1PKa&fileType=table#_LS_-hP_",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "3jJfvDzNfO",
@@ -59660,7 +59654,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=XQqwrauH&releaseId=EGnpi_DF",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=XQqwrauH&fileType=table#EGnpi_DF",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "oW_SaW36",
@@ -60162,7 +60156,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=vJdl0ALS&releaseId=edenqx7z",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=vJdl0ALS&fileType=table#edenqx7z",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "YQxXqJkYLH",
@@ -60299,7 +60293,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=UHgXLsR3aO&releaseId=GbMwT1o1sf",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=UHgXLsR3aO&fileType=table#GbMwT1o1sf",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "5r3TFFO-J1",
@@ -61435,7 +61429,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=6BZdUegIIJ&releaseId=0uSi30G3pG",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=6BZdUegIIJ&fileType=table#0uSi30G3pG",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "RdBgVaYCBg",
@@ -62369,7 +62363,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=kvN44JGTQD&releaseId=bPkIYMsc9O",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=kvN44JGTQD&fileType=table#bPkIYMsc9O",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "qrdzJsGH",
@@ -62696,7 +62690,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=RwQfi1mb&releaseId=sIQfoxku",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=RwQfi1mb&fileType=table#sIQfoxku",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "0kfk2CVwTn",
@@ -62769,7 +62763,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Of6cBWRb&releaseId=EdHGeF1V",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Of6cBWRb&fileType=table#EdHGeF1V",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "636O8UvSPA",
@@ -63868,7 +63862,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=rp_w4Hj9&releaseId=3gqaChYz",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=rp_w4Hj9&fileType=table#3gqaChYz",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "yKy2iXgI",
@@ -64104,7 +64098,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=TqjoPZpv&releaseId=V-7ufn2x",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=TqjoPZpv&fileType=table#V-7ufn2x",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "UvmkHwJfiI",
@@ -64466,7 +64460,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=CvHTBLKMOf&releaseId=-2FHgAw-ZW",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=CvHTBLKMOf&fileType=table#-2FHgAw-ZW",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "7kHZGWMl",
@@ -65074,7 +65068,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=uwY8TgALj4&releaseId=ZxAlHYgoyc",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=uwY8TgALj4&fileType=table#ZxAlHYgoyc",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "yg5E1jGl",
@@ -65132,7 +65126,7 @@
     },
     {
       "tableId": "RzBFXa0VXL",
-      "releaseId": "xSV2VA5xRy",
+      "releaseId": "Oj7Shd-f4V",
       "name": "Moulin Rouge",
       "manufacturer": "Williams",
       "year": 1965,
@@ -65143,22 +65137,21 @@
       "mpu": null,
       "type": "EM",
       "authors": [
-        "Ext2k",
         "JPSalas",
-        "Halen",
-        "HauntFreaks"
+        "Halen"
       ],
       "matchedAuthors": [
-        "JPSalas",
-        "HauntFreaks"
+        "JPSalas"
       ],
       "features": [
-        "VR"
+        "incl. B2S",
+        "no ROM",
+        "LUT"
       ],
       "format": "VPX",
-      "version": "1.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/RzBFXa0VXL_b2s_1701478480569.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/RzBFXa0VXL_table_1701880208896.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/Oj7Shd-f4V_1752357617049.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=1634",
       "romId": null,
       "romAuthor": null,
@@ -65169,9 +65162,9 @@
           "url": "https://pinballprimer.github.io/moulinrouge_GRDjY.html"
         }
       ],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=RzBFXa0VXL&releaseId=xSV2VA5xRy",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=RzBFXa0VXL&fileType=table#xSV2VA5xRy",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=RzBFXa0VXL&releaseId=Oj7Shd-f4V",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=RzBFXa0VXL&fileType=table#Oj7Shd-f4V",
+      "inPool": true
     },
     {
       "tableId": "n0QJLWPB",
@@ -65315,7 +65308,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=jtgUp_TSUu&releaseId=ZfHinkmsv1",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=jtgUp_TSUu&fileType=table#ZfHinkmsv1",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "thdMKFGA1v",
@@ -65404,7 +65397,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=zEeeUTpn&releaseId=6ZpMRfLa",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=zEeeUTpn&fileType=table#6ZpMRfLa",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "swNXuUT8",
@@ -65974,7 +65967,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=gsPcDzWj&releaseId=jbI-H9HYQ6",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=gsPcDzWj&fileType=table#jbI-H9HYQ6",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "A_njY0st9z",
@@ -66144,7 +66137,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=IWdu8sIk&releaseId=6lp0OIj9",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=IWdu8sIk&fileType=table#6lp0OIj9",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "He77xlyx4E",
@@ -66182,7 +66175,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=He77xlyx4E&releaseId=VlXgYBExo7",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=He77xlyx4E&fileType=table#VlXgYBExo7",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "tCS2c0N__s",
@@ -66953,7 +66946,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Oa743qSl&releaseId=MtNXtRHz",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Oa743qSl&fileType=table#MtNXtRHz",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "3qiVYsQP",
@@ -67758,7 +67751,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=YPTXiOJJ&releaseId=rZRXD2fK",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=YPTXiOJJ&fileType=table#rZRXD2fK",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "mtKGKnBh",
@@ -67949,7 +67942,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=WFLSRtkX&releaseId=18aek0ft",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=WFLSRtkX&fileType=table#18aek0ft",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "A0113ktq",
@@ -68405,7 +68398,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=7Ptva-BnAT&releaseId=MwtLDVb00M",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=7Ptva-BnAT&fileType=table#MwtLDVb00M",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "9ZeQZnFs3m",
@@ -68507,7 +68500,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=ptcOPvyW&releaseId=Eqv7Sgi8",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=ptcOPvyW&fileType=table#Eqv7Sgi8",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "cq_6xkA-hb",
@@ -68917,7 +68910,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=oA-XPy3V&releaseId=vSXyqxaC",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=oA-XPy3V&fileType=table#vSXyqxaC",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "iKfvVMFbm0",
@@ -69136,7 +69129,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=rKPS_hOdzx&releaseId=ElOXnRKzP1",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=rKPS_hOdzx&fileType=table#ElOXnRKzP1",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "e3tZ4pFr",
@@ -69181,7 +69174,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=e3tZ4pFr&releaseId=sSLEyWTYKJ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=e3tZ4pFr&fileType=table#sSLEyWTYKJ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "h1XTEBisOD",
@@ -69222,7 +69215,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=h1XTEBisOD&releaseId=xb6qX3tYGO",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=h1XTEBisOD&fileType=table#xb6qX3tYGO",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "8L4f2khJ",
@@ -69384,7 +69377,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=gDY-tH1kl8&releaseId=LXp6HWqkH0",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=gDY-tH1kl8&fileType=table#LXp6HWqkH0",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "AydHvjE_",
@@ -70229,7 +70222,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=A6CAtd9l-J&releaseId=CO7wicKlX2",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=A6CAtd9l-J&fileType=table#CO7wicKlX2",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "ntPRAsXy",
@@ -70983,7 +70976,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=HcqlnWQTnQ&releaseId=EmjcdrN_YY",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=HcqlnWQTnQ&fileType=table#EmjcdrN_YY",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "DZu7geP75O",
@@ -71485,7 +71478,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=LciGhwwD&releaseId=yZMbDIKg",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=LciGhwwD&fileType=table#yZMbDIKg",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "gwzFuMniNN",
@@ -72945,7 +72938,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=9yq0aV2s&releaseId=2pjaJPIPLT",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=9yq0aV2s&fileType=table#2pjaJPIPLT",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "lVAa60DK",
@@ -73789,7 +73782,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=BZBtz1GsLi&releaseId=Gn5LmZ9Jcu",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=BZBtz1GsLi&fileType=table#Gn5LmZ9Jcu",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "6iDMVzcT",
@@ -73834,7 +73827,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=6iDMVzcT&releaseId=xe0gVNzP",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=6iDMVzcT&fileType=table#xe0gVNzP",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "I7mX65rZ",
@@ -74180,7 +74173,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=ZRr0EPnA&releaseId=lyARPy7B",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=ZRr0EPnA&fileType=table#lyARPy7B",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "QID8mxVV",
@@ -75363,7 +75356,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=up16125ap5&releaseId=xERB_g2Df6",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=up16125ap5&fileType=table#xERB_g2Df6",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "FI03TeQKAA",
@@ -76292,7 +76285,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=bkbhaVNY&releaseId=K-v2s-oh",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=bkbhaVNY&fileType=table#K-v2s-oh",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "eVLVuAq1oI",
@@ -76693,7 +76686,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=x3xeg4Xt&releaseId=ZC-s5HC3",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=x3xeg4Xt&fileType=table#ZC-s5HC3",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "LFm7pokZ",
@@ -77096,7 +77089,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=gZwuBmOi5F&releaseId=nya-dnobhA",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=gZwuBmOi5F&fileType=table#nya-dnobhA",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "WfMP-L_q",
@@ -77307,7 +77300,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=2mDm9-K67v&releaseId=T_29DPehyU",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=2mDm9-K67v&fileType=table#T_29DPehyU",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "HwFnvic7BM",
@@ -78779,7 +78772,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=w366X-7dKK&releaseId=6e4D7Pt3pk",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=w366X-7dKK&fileType=table#6e4D7Pt3pk",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "It5FEKpT",
@@ -79407,7 +79400,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Dl0GyuuP&releaseId=quvoRA6I",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Dl0GyuuP&fileType=table#quvoRA6I",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "0YtgbHKXf_",
@@ -79521,7 +79514,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=FFQaRoD2&releaseId=BF10ufWV",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=FFQaRoD2&fileType=table#BF10ufWV",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "5DLGfQ-9eg",
@@ -80479,7 +80472,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=-bG4P570&releaseId=4C2p4x_l",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=-bG4P570&fileType=table#4C2p4x_l",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Ae2-SG1h",
@@ -80524,7 +80517,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Ae2-SG1h&releaseId=9EMjy3Uo",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Ae2-SG1h&fileType=table#9EMjy3Uo",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "-YvvPVSn",
@@ -80928,7 +80921,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=UzXkoGKR_o&releaseId=5eafJgd5w0",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=UzXkoGKR_o&fileType=table#5eafJgd5w0",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "7lsNTneBfU",
@@ -81217,7 +81210,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=S7wFYuhGkU&releaseId=9PjC1pWGIG",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=S7wFYuhGkU&fileType=table#9PjC1pWGIG",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "qxs7iYQI",
@@ -81445,7 +81438,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=KWr7oeIX5n&releaseId=7TpU6EgObk",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=KWr7oeIX5n&fileType=table#7TpU6EgObk",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "WCDdGRnKza",
@@ -81997,7 +81990,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=lyjFgaNS&releaseId=gcL8pb0D",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=lyjFgaNS&fileType=table#gcL8pb0D",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "KulBN23mnk",
@@ -82278,7 +82271,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=nlhvszavbA&releaseId=pb2pjearvg",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=nlhvszavbA&fileType=table#pb2pjearvg",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "AHlwtbi0zu",
@@ -82833,7 +82826,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=1nfLOlAyUn&releaseId=WgftrorlYC",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=1nfLOlAyUn&fileType=table#WgftrorlYC",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Mih4SR58dH",
@@ -82942,7 +82935,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=VJ1rVUuE&releaseId=x8B4_2eg",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=VJ1rVUuE&fileType=table#x8B4_2eg",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "V04lxsG4",
@@ -82982,7 +82975,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=V04lxsG4&releaseId=3O9ZAT-1",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=V04lxsG4&fileType=table#3O9ZAT-1",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "kg3SCmzd",
@@ -83065,7 +83058,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=s0-Vv7ao&releaseId=3KCuV4_-",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=s0-Vv7ao&fileType=table#3KCuV4_-",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "UVJGVYQc",
@@ -83193,7 +83186,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=AmeGyl2f&releaseId=C0avoccY",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=AmeGyl2f&fileType=table#C0avoccY",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "8v_MnhT5",
@@ -83361,7 +83354,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=_tKtV9Te&releaseId=m4VJeoKZ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=_tKtV9Te&fileType=table#m4VJeoKZ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "__fy1P9r",
@@ -83680,7 +83673,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=X2qYz5Fxqj&releaseId=mvO7iGKsB-",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=X2qYz5Fxqj&fileType=table#mvO7iGKsB-",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "QYJ31P-C",
@@ -83808,7 +83801,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=e7k79SG-&releaseId=HOcMpkPP",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=e7k79SG-&fileType=table#HOcMpkPP",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "DUv3nLLsHD",
@@ -83884,7 +83877,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=5RaindsR7o&releaseId=16nPFvO252",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=5RaindsR7o&fileType=table#16nPFvO252",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "RkePnFCWZa",
@@ -84299,7 +84292,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=4A3ZHO0F&releaseId=nt_tzALK",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=4A3ZHO0F&fileType=table#nt_tzALK",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "YtWPUYm7",
@@ -84865,7 +84858,7 @@
     },
     {
       "tableId": "wyXvARV1",
-      "releaseId": "PVEIN8Zo0R",
+      "releaseId": "95JKNpiW",
       "name": "Skateboard",
       "manufacturer": "Inder",
       "year": 1980,
@@ -84876,25 +84869,26 @@
       "mpu": null,
       "type": "SS",
       "authors": [
-        "Ext2k",
         "JPSalas",
-        "Akiles50000",
+        "Perimaton",
+        "Inderman",
+        "Gaston",
         "Mfuegemann",
+        "Kiwi",
         "Pmax65",
-        "TastyWasps"
+        "RajoJoey",
+        "Akiles50000"
       ],
       "matchedAuthors": [
-        "JPSalas",
-        "TastyWasps"
+        "JPSalas"
       ],
       "features": [
-        "VR",
-        "incl. B2S"
+        "LUT"
       ],
       "format": "VPX",
-      "version": "1.0.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/wyXvARV1_b2s_1703861199117.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/wyXvARV1_table_1701209276040.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/95JKNpiW_1737254056212.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=4479",
       "romId": "skatebrd",
       "romAuthor": "Destruk",
@@ -84905,9 +84899,9 @@
         }
       ],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=wyXvARV1&releaseId=PVEIN8Zo0R",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=wyXvARV1&fileType=table#PVEIN8Zo0R",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=wyXvARV1&releaseId=95JKNpiW",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=wyXvARV1&fileType=table#95JKNpiW",
+      "inPool": true
     },
     {
       "tableId": "irHu4Nf8aC",
@@ -85236,7 +85230,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=QJbviO_eed&releaseId=VOT4FxKdci",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=QJbviO_eed&fileType=table#VOT4FxKdci",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "RfFdm22ut3",
@@ -85861,7 +85855,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=4Bib3gXZ&releaseId=DICfGmxH",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=4Bib3gXZ&fileType=table#DICfGmxH",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "BIckPsZTra",
@@ -86140,7 +86134,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=2QyCWlvWka&releaseId=VPPQSMxX5t",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=2QyCWlvWka&fileType=table#VPPQSMxX5t",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "biLLGMH8",
@@ -86335,7 +86329,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=3Skym5ZBsw&releaseId=y-UtawbtXG",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=3Skym5ZBsw&fileType=table#y-UtawbtXG",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "EROqFKB-ih",
@@ -86373,7 +86367,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=EROqFKB-ih&releaseId=3qT6B8zupK",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=EROqFKB-ih&fileType=table#3qT6B8zupK",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "vfXW5ICv",
@@ -86484,7 +86478,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=1NhVOck2tf&releaseId=WIHvisfHlP",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=1NhVOck2tf&fileType=table#WIHvisfHlP",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "3y4iGBXr",
@@ -86985,7 +86979,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=g4Cff3egdT&releaseId=nW913ApkhO",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=g4Cff3egdT&fileType=table#nW913ApkhO",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "FkkA7R0w",
@@ -87505,7 +87499,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=0JuaX_LC&releaseId=uvNi1DbR",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=0JuaX_LC&fileType=table#uvNi1DbR",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "nrzNYtRn",
@@ -87766,7 +87760,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=l08huPSJ&releaseId=lSoF_7UR",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=l08huPSJ&fileType=table#lSoF_7UR",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "QMvnDgLhPv",
@@ -87882,7 +87876,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=VgVurMOsQU&releaseId=9ZguRM79xu",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=VgVurMOsQU&fileType=table#9ZguRM79xu",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "RG8TZrvsgz",
@@ -87926,7 +87920,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=RG8TZrvsgz&releaseId=iMGNwZh0as",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=RG8TZrvsgz&fileType=table#iMGNwZh0as",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "mEWEUmMsJL",
@@ -88103,7 +88097,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=zzZ8dllYEA&releaseId=H8AX4vOB02",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=zzZ8dllYEA&fileType=table#H8AX4vOB02",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "b3ADIOaj",
@@ -88199,7 +88193,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=nsuhjPvo0f&releaseId=6-rVDdqqPM",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=nsuhjPvo0f&fileType=table#6-rVDdqqPM",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "UvueodZg",
@@ -88686,7 +88680,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=sv9glhK-&releaseId=YBMtQxF7",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=sv9glhK-&fileType=table#YBMtQxF7",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "B601B86M",
@@ -89016,7 +89010,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=bzVsEPQy&releaseId=iqVOU959",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=bzVsEPQy&fileType=table#iqVOU959",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Em0MXlrN",
@@ -89417,7 +89411,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=QPXHSssh&releaseId=HWcqxKia",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=QPXHSssh&fileType=table#HWcqxKia",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Tkfx3m1d",
@@ -90230,7 +90224,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=gukdr6MNkd&releaseId=GRhY1ouMsK",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=gukdr6MNkd&fileType=table#GRhY1ouMsK",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "WaSg-cv96U",
@@ -90804,7 +90798,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=2rySSsJBBq&releaseId=8cBN-4GOnW",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=2rySSsJBBq&fileType=table#8cBN-4GOnW",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Kbfff0alF5",
@@ -91186,7 +91180,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=a_C3Wh0aHE&releaseId=2BtP-2bk3p",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=a_C3Wh0aHE&fileType=table#2BtP-2bk3p",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "eKpfZo80",
@@ -91340,7 +91334,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=O4oV8ZEUcC&releaseId=1OnHb-hEZ8",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=O4oV8ZEUcC&fileType=table#1OnHb-hEZ8",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "5RKcbqT2",
@@ -92690,7 +92684,7 @@
     },
     {
       "tableId": "IyGpzUVN",
-      "releaseId": "-paFBOWzxk",
+      "releaseId": "CuxlVFK2",
       "name": "Stardust",
       "manufacturer": "Williams",
       "year": 1971,
@@ -92701,23 +92695,25 @@
       "mpu": null,
       "type": "EM",
       "authors": [
-        "Ext2k",
         "JPSalas",
-        "TastyWasps"
+        "STAT",
+        "RetroM4n",
+        "Leeoneil",
+        "Albert"
       ],
       "matchedAuthors": [
-        "JPSalas",
-        "TastyWasps"
+        "JPSalas"
       ],
       "features": [
+        "incl. B2S",
         "no ROM",
-        "VR",
-        "incl. B2S"
+        "LUT",
+        "DOF"
       ],
       "format": "VPX",
-      "version": "1.0.0",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/taubO_zJtc_1710102030880.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/IyGpzUVN_table_1701208755696.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/CuxlVFK2_1735047140171.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=2359",
       "romId": null,
       "romAuthor": null,
@@ -92728,9 +92724,9 @@
           "url": "https://pinballprimer.github.io/stardust_G4qO8.html"
         }
       ],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=IyGpzUVN&releaseId=-paFBOWzxk",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=IyGpzUVN&fileType=table#-paFBOWzxk",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=IyGpzUVN&releaseId=CuxlVFK2",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=IyGpzUVN&fileType=table#CuxlVFK2",
+      "inPool": true
     },
     {
       "tableId": "k8-hOYwg",
@@ -93576,7 +93572,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=6PgcNDSv&releaseId=MoF9H77Z",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=6PgcNDSv&fileType=table#MoF9H77Z",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "cm91AnGV",
@@ -94002,7 +93998,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=pyhwSstJB6&releaseId=0mW5_MfbsM",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=pyhwSstJB6&fileType=table#0mW5_MfbsM",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "33PJQwrT",
@@ -94501,7 +94497,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=NwLtspOH&releaseId=Kh58Qu6b",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=NwLtspOH&fileType=table#Kh58Qu6b",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "YqZk5n0Ros",
@@ -94546,7 +94542,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=YqZk5n0Ros&releaseId=zpn6Fy09Eg",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=YqZk5n0Ros&fileType=table#zpn6Fy09Eg",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "8Mb4GW5QCe",
@@ -95033,7 +95029,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=J7fNLt2j_R&releaseId=azUEEHYB_O",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=J7fNLt2j_R&fileType=table#azUEEHYB_O",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "-YIQhPef",
@@ -95162,7 +95158,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=3JJM_LuN&releaseId=YGQcYrc3",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=3JJM_LuN&fileType=table#YGQcYrc3",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "5_O71NJdqT",
@@ -95196,7 +95192,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=5_O71NJdqT&releaseId=YWpoDc0qZn",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=5_O71NJdqT&fileType=table#YWpoDc0qZn",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "uVMHgVjNFE",
@@ -95239,7 +95235,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=uVMHgVjNFE&releaseId=URmu8agRnn",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=uVMHgVjNFE&fileType=table#URmu8agRnn",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "5E063Ieu",
@@ -95280,7 +95276,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=5E063Ieu&releaseId=63kv0YHhDI",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=5E063Ieu&fileType=table#63kv0YHhDI",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "LZnx7Q5h",
@@ -95668,7 +95664,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=cPRFyLLw&releaseId=GMtD8yFY",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=cPRFyLLw&fileType=table#GMtD8yFY",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "N9m3mQK3",
@@ -96122,7 +96118,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=52apy12OEb&releaseId=ARdJgsGeZL",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=52apy12OEb&fileType=table#ARdJgsGeZL",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "4FLcO2bR",
@@ -97035,7 +97031,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=-6-Wn7sD3g&releaseId=HCNqS9MwlB",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=-6-Wn7sD3g&fileType=table#HCNqS9MwlB",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "7eRiA3gK",
@@ -102658,7 +102654,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=d4FUrVlu&releaseId=VoLfIln2",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=d4FUrVlu&fileType=table#VoLfIln2",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "qaHaA8CP",
@@ -106415,7 +106411,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=La4w4pVTqS&releaseId=5kNy60Kh5z",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=La4w4pVTqS&fileType=table#5kNy60Kh5z",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "OmfCTXi-aL",
@@ -106517,7 +106513,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Zzvpb-uQ&releaseId=MlGan4po",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Zzvpb-uQ&fileType=table#MlGan4po",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "b26rL83D9Z",
@@ -106666,7 +106662,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=sBFTXZ7g7C&releaseId=ppb1OcNvQb",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=sBFTXZ7g7C&fileType=table#ppb1OcNvQb",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "6IANsOcS",
@@ -107436,7 +107432,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=indn5XDk&releaseId=Fe0ZXcAu",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=indn5XDk&fileType=table#Fe0ZXcAu",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Tr4QuA4p",
@@ -107547,7 +107543,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=NU0YXld6&releaseId=V8oRKtb8V7",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=NU0YXld6&fileType=table#V8oRKtb8V7",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "HBvmdgnGmZ",
@@ -108228,7 +108224,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=qrLAyz0vLm&releaseId=DtfiLjoDm3",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=qrLAyz0vLm&fileType=table#DtfiLjoDm3",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "ccbzluehsm",
@@ -108452,7 +108448,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=dATFxT-tFL&releaseId=cN_hykCey3",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=dATFxT-tFL&fileType=table#cN_hykCey3",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "r5DTwPZy",
@@ -108965,7 +108961,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Iv1LxZ3NQx&releaseId=GiChrAHMAJ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Iv1LxZ3NQx&fileType=table#GiChrAHMAJ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "s_qTTo6n",
@@ -109290,7 +109286,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=KeKAVXd5yV&releaseId=uKcUlo9Fj8",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=KeKAVXd5yV&fileType=table#uKcUlo9Fj8",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "U-6CcRSo",
@@ -109891,7 +109887,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=Y-_IF4hA&releaseId=5BP4FGZI",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=Y-_IF4hA&fileType=table#5BP4FGZI",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "gwtYoPt6Ko",
@@ -109997,7 +109993,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=GGhNwUOqdl&releaseId=rEmXTa99r9",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=GGhNwUOqdl&fileType=table#rEmXTa99r9",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "EL6V9UiP",
@@ -110163,7 +110159,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=EkWQlQ2ntX&releaseId=EbZweEY7Yc",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=EkWQlQ2ntX&fileType=table#EbZweEY7Yc",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "W9BhmQ-h1D",
@@ -110205,7 +110201,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=W9BhmQ-h1D&releaseId=mDPTLqKpVY",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=W9BhmQ-h1D&fileType=table#mDPTLqKpVY",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "2w2fS-yluY",
@@ -110567,7 +110563,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=0Vqc_lNc&releaseId=xGsCQ1ve",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=0Vqc_lNc&fileType=table#xGsCQ1ve",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "VJRn9QME",
@@ -110995,7 +110991,7 @@
     },
     {
       "tableId": "tzosvH4G",
-      "releaseId": "8W1yGtD4",
+      "releaseId": "UiOAG5W7",
       "name": "Viper",
       "manufacturer": "Stern",
       "year": 1981,
@@ -111005,22 +111001,23 @@
       "mpu": "Stern M-200 MPU",
       "type": "SS",
       "authors": [
-        "Arconovum",
         "JPSalas",
-        "Bord"
+        "Akiles50000",
+        "StrangeLeo72",
+        "Arngrim"
       ],
       "matchedAuthors": [
-        "JPSalas",
-        "Bord"
+        "JPSalas"
       ],
       "features": [
-        "FSS",
-        "MOD"
+        "LUT",
+        "DOF",
+        "SSF"
       ],
       "format": "VPX",
-      "version": "1.0.0-2.5",
+      "version": "7.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/c8aca0385d6d15e233c884772ad1500c_b2s_1638094245102.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/tzosvH4G_table_1687229374640.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/UiOAG5W7_1734970652595.webp",
       "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=2739",
       "romId": "viper",
       "romAuthor": "Destruk",
@@ -111036,9 +111033,9 @@
           "url": "https://pinballprimer.github.io/viper_G5vXB.html"
         }
       ],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=tzosvH4G&releaseId=8W1yGtD4",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=tzosvH4G&fileType=table#8W1yGtD4",
-      "inPool": false
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=tzosvH4G&releaseId=UiOAG5W7",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=tzosvH4G&fileType=table#UiOAG5W7",
+      "inPool": true
     },
     {
       "tableId": "D6pSfkMH",
@@ -111083,7 +111080,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=D6pSfkMH&releaseId=BFBwDKWzdq",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=D6pSfkMH&fileType=table#BFBwDKWzdq",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "w33q-8UP",
@@ -111219,7 +111216,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=5VCFzTKa&releaseId=UGEORBws",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=5VCFzTKa&fileType=table#UGEORBws",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "WrRaxvWk",
@@ -111455,7 +111452,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=OlDR_xwk&releaseId=KYrNzKyz",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=OlDR_xwk&fileType=table#KYrNzKyz",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Ml8YZsKL8w",
@@ -112020,7 +112017,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=opCgaArraX&releaseId=DF05i-QwoD",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=opCgaArraX&fileType=table#DF05i-QwoD",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "l0DGA4A_nl",
@@ -113350,7 +113347,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=V-mtUQP0Rr&releaseId=meSdCIqXhZ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=V-mtUQP0Rr&fileType=table#meSdCIqXhZ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "5QyYcIX1",
@@ -113785,7 +113782,7 @@
       ],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=A3k5toHc&releaseId=11sxAwjH",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=A3k5toHc&fileType=table#11sxAwjH",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "GXsgeoz_",
@@ -114719,7 +114716,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=R8OX7JW6JD&releaseId=wgVo5SW1rJ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=R8OX7JW6JD&fileType=table#wgVo5SW1rJ",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "72AgNL4m",
@@ -114753,7 +114750,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=72AgNL4m&releaseId=gOq3VVOY",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=72AgNL4m&fileType=table#gOq3VVOY",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "QLZ1VIUrF4",
@@ -115159,7 +115156,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=mUdMpzs6&releaseId=RYlwkBae",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=mUdMpzs6&fileType=table#RYlwkBae",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "qnfbzBYh",
@@ -115241,7 +115238,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=hwnirdgw&releaseId=2jLSHjOV",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=hwnirdgw&fileType=table#2jLSHjOV",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "M_iewYMz",
@@ -115444,7 +115441,7 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=3ePJR5Una0&releaseId=74eECByxZ4",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=3ePJR5Una0&fileType=table#74eECByxZ4",
-      "inPool": false
+      "inPool": true
     },
     {
       "tableId": "Li_tiWCDR4",

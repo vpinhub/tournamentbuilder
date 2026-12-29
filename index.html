@@ -405,7 +405,7 @@ function renderPoolStatus() {
     const updated = dataUpdated
         ? ` Data updated ${dataUpdated.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}.`
         : '';
-    el('poolStatus').textContent = `${allTables.length} tables in the VPS database — ${getRandomCandidates().length} eligible for Random (nFozzy releases from approved authors). Search reaches every table.${updated}`;
+    el('poolStatus').textContent = `${allTables.length} tables in the VPS database — ${getRandomCandidates().length} eligible for Random (nFozzy releases from approved authors, plus JPSalas tables). Search reaches every table.${updated}`;
 }
 
 el('skipPlayed').addEventListener('change', renderPoolStatus);

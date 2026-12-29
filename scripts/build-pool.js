@@ -6,6 +6,7 @@
  * A table qualifies when at least one of its VPS table-file releases:
  *   - has "nFozzy" in its features list, AND
  *   - has at least one author matching TARGET_AUTHORS (substring, case-insensitive)
+ * or, failing that, is a VPX release led by one of NFOZZY_EXEMPT_AUTHORS.
  *
  * When a game has multiple qualifying releases, the "best" one is kept
  * (see scoreRelease) so the pool has exactly one entry per table.
@@ -38,6 +39,15 @@ const TARGET_AUTHORS = [
     'jpsalas',
     '=burger', // leading "=" means exact name: plain "burger" also hits Burgereater289
 ];
+
+// Lead authors (exact, lowercase) whose own VPX releases join the pool without
+// an nFozzy tag. Only used when a table has no approved nFozzy release.
+const NFOZZY_EXEMPT_AUTHORS = ['jpsalas'];
+
+function isExemptRelease(tf) {
+    const lead = ((tf.authors || [])[0] || '').toLowerCase();
+    return tf.tableFormat === 'VPX' && NFOZZY_EXEMPT_AUTHORS.includes(lead);
+}
 
 function matchesTargetAuthor(author) {
     const lower = author.toLowerCase();
@@ -143,6 +153,7 @@ async function main() {
 
     for (const game of games) {
         let bestQualifying = null;
+        let bestExempt = null;
         let bestOverall = null;
 
         for (const tf of game.tableFiles || []) {
@@ -150,10 +161,13 @@ async function main() {
             if (!bestOverall || score > bestOverall.score) bestOverall = { score, tf };
             if (hasNfozzy(tf.features) && (tf.authors || []).some(matchesTargetAuthor)) {
                 if (!bestQualifying || score > bestQualifying.score) bestQualifying = { score, tf };
+            } else if (isExemptRelease(tf)) {
+                if (!bestExempt || score > bestExempt.score) bestExempt = { score, tf };
             }
         }
 
         // A game with no table files at all can't generate a tournament helper URL — skip it.
+        bestQualifying = bestQualifying || bestExempt;
         const chosen = bestQualifying || bestOverall;
         if (!chosen) continue;
 
