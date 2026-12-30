@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:48:45.584Z",
+  "generatedAt": "2026-12-30T20:37:32.651Z",
   "sourceAuthors": [
     "vpinworkshop",
     "vpw",
@@ -17,7 +17,7 @@
     "jpsalas",
     "=burger"
   ],
-  "count": 2716,
+  "count": 2723,
   "poolCount": 692,
   "tables": [
     {
@@ -221,7 +221,7 @@
       "features": [],
       "format": "VPX",
       "version": "1.0",
-      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/NuaJjZ2y_table_1694189418394.webp",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/4aVBDQYSZ9_1798639868.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/NuaJjZ2y_table_1694189418394.webp",
       "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=2698",
       "romId": null,
@@ -9395,7 +9395,7 @@
       ],
       "format": "VPX",
       "version": "1.1.0",
-      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/JyxgU6op0S_b2s_1699893119525.webp",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/-7xoxcvYJ0_1798522563.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/dc4f53fc871c40eac6af97dd82151af5_table_1638289241413.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6354",
       "romId": null,
@@ -12963,14 +12963,14 @@
       ],
       "matchedAuthors": [],
       "features": [
-        "VPU Patch",
+        "MOD",
         "Fleep",
         "VR",
         "nFozzy",
         "incl. PuP"
       ],
       "format": "VPX",
-      "version": "0.94",
+      "version": "0.98",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/YO5NMebgfP_1795931911.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/UrjKuoMvft_1796359683.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6569",
@@ -26090,7 +26090,7 @@
       ],
       "format": "VPX",
       "version": "1.0",
-      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/O8sqFwnKgm_1798399880116.webp",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/nu50f2Mg_b2s_1699281754767.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/6USGl3xmtG_1798308536610.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6558",
       "romId": null,
@@ -31248,6 +31248,37 @@
       "inPool": true
     },
     {
+      "tableId": "HiIMwwhdH-",
+      "releaseId": "EpfCKASAmJ",
+      "name": "Dungeons & Dragons The Tyrant's Eye",
+      "manufacturer": "Stern",
+      "year": 2025,
+      "theme": [],
+      "mpu": null,
+      "type": null,
+      "authors": [
+        "dkkohler"
+      ],
+      "matchedAuthors": [],
+      "features": [
+        "Fleep",
+        "VR",
+        "nFozzy"
+      ],
+      "format": "VPX",
+      "version": "1.0",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/r2vYfNPsCy_1798640524.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/EpfCKASAmJ_1798583407378.webp",
+      "ipdbUrl": null,
+      "romId": null,
+      "romAuthor": null,
+      "romOptions": [],
+      "tutorials": [],
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=HiIMwwhdH-&releaseId=EpfCKASAmJ",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=HiIMwwhdH-&fileType=table#EpfCKASAmJ",
+      "inPool": false
+    },
+    {
       "tableId": "DoDyQd5m",
       "releaseId": "FzLbqQT6mn",
       "name": "Duotron",
@@ -32533,7 +32564,7 @@
         "no ROM"
       ],
       "format": "VPX",
-      "version": "0.95",
+      "version": "0.97",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/lZP1ZHtt_b2s_1699446975064.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/84iB8tx3WX_1798492291926.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6597",
@@ -38638,8 +38669,8 @@
         "nFozzy"
       ],
       "format": "VPX",
-      "version": "1.1.1",
-      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/tiNbHHcowI_1798521465.webp",
+      "version": "1.1.3",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/-7a-Ovn5MG_1798640508.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/tiNbHHcowI_1798521465.webp",
       "ipdbUrl": null,
       "romId": null,
@@ -42486,6 +42517,36 @@
       "inPool": false
     },
     {
+      "tableId": "oLvxDqme56",
+      "releaseId": "Az0kqaQoLS",
+      "name": "GTA VI 6 Vice City",
+      "manufacturer": "Original",
+      "year": 2026,
+      "theme": [
+        "Crime",
+        "Cars"
+      ],
+      "mpu": null,
+      "type": "SS",
+      "authors": [
+        "alex36"
+      ],
+      "matchedAuthors": [],
+      "features": [],
+      "format": "VPX",
+      "version": "1.0",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/Az0kqaQoLS_1798640339.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/Az0kqaQoLS_1798640339.webp",
+      "ipdbUrl": null,
+      "romId": null,
+      "romAuthor": null,
+      "romOptions": [],
+      "tutorials": [],
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=oLvxDqme56&releaseId=Az0kqaQoLS",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=oLvxDqme56&fileType=table#Az0kqaQoLS",
+      "inPool": false
+    },
+    {
       "tableId": "q86TI2sS",
       "releaseId": "pq6RYRws",
       "name": "Guardians of the Galaxy (Pro)",
@@ -42527,7 +42588,7 @@
     },
     {
       "tableId": "671IjPCYuN",
-      "releaseId": "_3ZHbzlbuv",
+      "releaseId": "pvk-aiLZ-p",
       "name": "Guardians of the Galaxy Trilogy",
       "manufacturer": "Original",
       "year": 2023,
@@ -42539,6 +42600,7 @@
       "mpu": null,
       "type": "SS",
       "authors": [
+        "Stevegooner123",
         "Marty02",
         "JPSalas",
         "Zen Studios",
@@ -42548,21 +42610,22 @@
         "JPSalas"
       ],
       "features": [
+        "MOD",
         "no ROM",
         "incl. B2S",
         "incl. Art"
       ],
       "format": "VPX",
-      "version": "4.0",
+      "version": "1.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/671IjPCYuN_b2s_1698246739201.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/_3ZHbzlbuv_1754192542972.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/pvk-aiLZ-p_1798634466547.webp",
       "ipdbUrl": null,
       "romId": null,
       "romAuthor": null,
       "romOptions": [],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=671IjPCYuN&releaseId=_3ZHbzlbuv",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=671IjPCYuN&fileType=table#_3ZHbzlbuv",
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=671IjPCYuN&releaseId=pvk-aiLZ-p",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=671IjPCYuN&fileType=table#pvk-aiLZ-p",
       "inPool": false
     },
     {
@@ -47273,6 +47336,40 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=1lnRcgK4&releaseId=vE4h59SP",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=1lnRcgK4&fileType=table#vE4h59SP",
+      "inPool": false
+    },
+    {
+      "tableId": "s8FWtZcUtU",
+      "releaseId": "MvELVM-Czg",
+      "name": "HUNTR/X: Golden Honmoon",
+      "manufacturer": "Original",
+      "year": 2026,
+      "theme": [
+        "Anime"
+      ],
+      "mpu": null,
+      "type": "SS",
+      "authors": [
+        "Baillo"
+      ],
+      "matchedAuthors": [],
+      "features": [
+        "Fleep",
+        "VR",
+        "incl. B2S",
+        "no ROM"
+      ],
+      "format": null,
+      "version": "1.1",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MvELVM-Czg_1798639804.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MvELVM-Czg_1798639804.webp",
+      "ipdbUrl": null,
+      "romId": null,
+      "romAuthor": null,
+      "romOptions": [],
+      "tutorials": [],
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=s8FWtZcUtU&releaseId=MvELVM-Czg",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=s8FWtZcUtU&fileType=table#MvELVM-Czg",
       "inPool": false
     },
     {
@@ -53784,7 +53881,7 @@
         "no ROM"
       ],
       "format": "VPX",
-      "version": "1.0",
+      "version": "1.0.1",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/0EV7UN88_b2s_1698246896133.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/Ltvo0W2Mhw_1798343123.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=1340",
@@ -54191,7 +54288,7 @@
       ],
       "format": "VPX",
       "version": "2.0",
-      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/QvrR6iZWBP_1797642258.webp",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/xl34WAdllR_1798576308252.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/QvrR6iZWBP_1797642258.webp",
       "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=6575",
       "romId": null,
@@ -55208,7 +55305,7 @@
       ],
       "format": "VPX",
       "version": "1.1",
-      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/hp5OdzgmtD_1798522703.webp",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/fNSZhUQwuI_1798640534.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/7_i0TqJUXf_1798522528.webp",
       "ipdbUrl": null,
       "romId": null,
@@ -78241,7 +78338,7 @@
       ],
       "format": "VPX",
       "version": "1.03",
-      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/qpXlf2SHlE_1796785542.webp",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/QKX71BTwWO_1798573975971.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/qpXlf2SHlE_1796785542.webp",
       "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=4446",
       "romId": "rfm_160",
@@ -78371,6 +78468,39 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=IItQ56T8b1&releaseId=uE3Jxn_-tp",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=IItQ56T8b1&fileType=table#uE3Jxn_-tp",
+      "inPool": false
+    },
+    {
+      "tableId": "CIwZbZVqcv",
+      "releaseId": "FW4XfFWSlX",
+      "name": "Rick and Morty",
+      "manufacturer": "Original",
+      "year": 2026,
+      "theme": [
+        "Cartoon",
+        "Science Fiction"
+      ],
+      "mpu": null,
+      "type": "SS",
+      "authors": [
+        "Blade91100",
+        "Oroborus"
+      ],
+      "matchedAuthors": [],
+      "features": [
+        "incl. PuP"
+      ],
+      "format": null,
+      "version": "4.0",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/v8KSq1RosF_1798640551.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/FW4XfFWSlX_1798639605.webp",
+      "ipdbUrl": null,
+      "romId": null,
+      "romAuthor": null,
+      "romOptions": [],
+      "tutorials": [],
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=CIwZbZVqcv&releaseId=FW4XfFWSlX",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=CIwZbZVqcv&fileType=table#FW4XfFWSlX",
       "inPool": false
     },
     {
@@ -85427,6 +85557,38 @@
       "inPool": false
     },
     {
+      "tableId": "QTTTbVoer4",
+      "releaseId": "JuRBIHMcwE",
+      "name": "Slash",
+      "manufacturer": "Original",
+      "year": 2026,
+      "theme": [
+        "Music",
+        "Rock n roll"
+      ],
+      "mpu": null,
+      "type": "SS",
+      "authors": [
+        "mds75"
+      ],
+      "matchedAuthors": [],
+      "features": [
+        "no ROM"
+      ],
+      "format": "VPX",
+      "version": "1.0.1",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/JuRBIHMcwE_1798639493.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/JuRBIHMcwE_1798639493.webp",
+      "ipdbUrl": null,
+      "romId": null,
+      "romAuthor": null,
+      "romOptions": [],
+      "tutorials": [],
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=QTTTbVoer4&releaseId=JuRBIHMcwE",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=QTTTbVoer4&fileType=table#JuRBIHMcwE",
+      "inPool": false
+    },
+    {
       "tableId": "QjbgnpkZFU",
       "releaseId": "juayUwEg_b",
       "name": "Slash's Snakepit It's Five O'clock Somewhere",
@@ -88061,6 +88223,39 @@
       "tutorials": [],
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=tQ84YBCy&releaseId=BbjG5blF",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=tQ84YBCy&fileType=table#BbjG5blF",
+      "inPool": false
+    },
+    {
+      "tableId": "uArC-R-pZq",
+      "releaseId": "iEpYvyvB7B",
+      "name": "Space Ship",
+      "manufacturer": "Williams",
+      "year": 1961,
+      "theme": [
+        "Outer Space"
+      ],
+      "mpu": null,
+      "type": "EM",
+      "authors": [
+        "Zer0Gravity"
+      ],
+      "matchedAuthors": [],
+      "features": [
+        "VR",
+        "incl. B2S",
+        "nFozzy"
+      ],
+      "format": "VPX",
+      "version": "1.0",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/J_5UPZk_iU_1798639979.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/iEpYvyvB7B_1798639978.webp",
+      "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=2259",
+      "romId": null,
+      "romAuthor": null,
+      "romOptions": [],
+      "tutorials": [],
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=uArC-R-pZq&releaseId=iEpYvyvB7B",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=uArC-R-pZq&fileType=table#iEpYvyvB7B",
       "inPool": false
     },
     {
@@ -94889,6 +95084,39 @@
       "inPool": false
     },
     {
+      "tableId": "q9QREFD-i2",
+      "releaseId": "erhDyl5efp",
+      "name": "Super Mario's World",
+      "manufacturer": "Original",
+      "year": 2026,
+      "theme": [
+        "Video Game"
+      ],
+      "mpu": null,
+      "type": "SS",
+      "authors": [
+        "Retrorommy6604"
+      ],
+      "matchedAuthors": [],
+      "features": [
+        "VR",
+        "incl. B2S",
+        "incl. PuP"
+      ],
+      "format": "VPX",
+      "version": "1.0",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/erhDyl5efp_1798640413.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/erhDyl5efp_1798640413.webp",
+      "ipdbUrl": null,
+      "romId": null,
+      "romAuthor": null,
+      "romOptions": [],
+      "tutorials": [],
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=q9QREFD-i2&releaseId=erhDyl5efp",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=q9QREFD-i2&fileType=table#erhDyl5efp",
+      "inPool": false
+    },
+    {
       "tableId": "PeF3uTSU",
       "releaseId": "fthyCqxH",
       "name": "Super Nova",
@@ -97504,37 +97732,41 @@
     },
     {
       "tableId": "vV5wCtJ7zj",
-      "releaseId": "_LqKakvS9d",
+      "releaseId": "L_0D0H0yF6",
       "name": "Teenage Mutant Ninja Turtles",
       "manufacturer": "Stern",
       "year": 2020,
       "theme": [
         "Licensed Theme",
-        "Movie",
         "Cartoon",
+        "Movie",
         "Television Series"
       ],
       "mpu": null,
       "type": "SS",
       "authors": [
-        "rulo12mayo"
+        "Mesterial",
+        "Cheese3075",
+        "Bigus1",
+        "Pattyg234",
+        "Redbone"
       ],
       "matchedAuthors": [],
       "features": [
-        "BAM",
-        "FizX"
+        "VPU Patch",
+        "VR"
       ],
-      "format": "FP",
-      "version": "2026-11-11",
-      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/_LqKakvS9d_1794459770.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/_LqKakvS9d_1794459770.webp",
+      "format": "VPX",
+      "version": "1.0",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/HSoYZLTTuI_1798570130066.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/L_0D0H0yF6_1798030200.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6730",
       "romId": null,
       "romAuthor": null,
       "romOptions": [],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=vV5wCtJ7zj&releaseId=_LqKakvS9d",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=vV5wCtJ7zj&fileType=table#_LqKakvS9d",
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=vV5wCtJ7zj&releaseId=L_0D0H0yF6",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=vV5wCtJ7zj&fileType=table#L_0D0H0yF6",
       "inPool": false
     },
     {
@@ -101971,7 +102203,7 @@
     },
     {
       "tableId": "RgCxkEAlge",
-      "releaseId": "ASvyg9JgwM",
+      "releaseId": "tjgt1KuKjo",
       "name": "The Mandalorian",
       "manufacturer": "Original",
       "year": 2026,
@@ -101983,7 +102215,7 @@
       "mpu": null,
       "type": "SS",
       "authors": [
-        "rulo12mayo"
+        "PercyGlenn"
       ],
       "matchedAuthors": [],
       "features": [
@@ -101991,16 +102223,16 @@
         "FizX"
       ],
       "format": "FP",
-      "version": null,
-      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/ASvyg9JgwM_1796951170.webp",
-      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/ASvyg9JgwM_1796951170.webp",
+      "version": "1.0",
+      "b2sImageUrl": null,
+      "tableImageUrl": null,
       "ipdbUrl": null,
       "romId": null,
       "romAuthor": null,
       "romOptions": [],
       "tutorials": [],
-      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=RgCxkEAlge&releaseId=ASvyg9JgwM",
-      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=RgCxkEAlge&fileType=table#ASvyg9JgwM",
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=RgCxkEAlge&releaseId=tjgt1KuKjo",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=RgCxkEAlge&fileType=table#tjgt1KuKjo",
       "inPool": false
     },
     {
