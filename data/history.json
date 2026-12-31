@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T20:37:34.935Z",
-  "count": 93,
+  "generatedAt": "2026-12-31T20:50:03.174Z",
+  "count": 94,
   "byTable": {
     "the goonies never say die pinball": {
       "table": "THE GOONIES NEVER SAY DIE PINBALL",
@@ -652,6 +652,13 @@
       "period": "12/20/2026 - 12/27/2026",
       "winner": "TheEternalGremmie",
       "date": "2026-12-27"
+    },
+    "the who's tommy pinball wizard": {
+      "table": "The Who's Tommy Pinball Wizard",
+      "competition": "Thursday Throwdown",
+      "period": "12/24/2026 - 12/31/2026",
+      "winner": "Lroy",
+      "date": "2026-12-31"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:37:32.651Z",
+  "generatedAt": "2026-12-31T20:50:01.180Z",
   "sourceAuthors": [
     "vpinworkshop",
     "vpw",
@@ -17,7 +17,7 @@
     "jpsalas",
     "=burger"
   ],
-  "count": 2723,
+  "count": 2724,
   "poolCount": 692,
   "tables": [
     {
@@ -53881,7 +53881,7 @@
         "no ROM"
       ],
       "format": "VPX",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/0EV7UN88_b2s_1698246896133.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/Ltvo0W2Mhw_1798343123.webp",
       "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=1340",
@@ -75349,7 +75349,7 @@
         "incl. B2S"
       ],
       "format": "VPX",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/oYpZkGq6ts_1798520985.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/8GuQR97qKP_1798520983.webp",
       "ipdbUrl": null,
@@ -104466,7 +104466,7 @@
         "Music"
       ],
       "format": "VPX",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/6Tvz5jmi6b_1796262228172.webp",
       "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/6Tvz5jmi6b_1796262228172.webp",
       "ipdbUrl": null,
@@ -113580,6 +113580,39 @@
       "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=V-mtUQP0Rr&releaseId=meSdCIqXhZ",
       "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=V-mtUQP0Rr&fileType=table#meSdCIqXhZ",
       "inPool": true
+    },
+    {
+      "tableId": "GJmSgohLZb",
+      "releaseId": "owEoCX2vBD",
+      "name": "Winchester Mystery House",
+      "manufacturer": "Barrels of Fun",
+      "year": 2025,
+      "theme": [],
+      "mpu": null,
+      "type": null,
+      "authors": [
+        "Solters",
+        "Elderlybucketo"
+      ],
+      "matchedAuthors": [],
+      "features": [
+        "VR",
+        "nFozzy",
+        "Fleep",
+        "incl. B2S"
+      ],
+      "format": "VPX",
+      "version": "1.1.5",
+      "b2sImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/W4JsOmIXQz_1798730127504.webp",
+      "tableImageUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/owEoCX2vBD_1798729945102.webp",
+      "ipdbUrl": null,
+      "romId": null,
+      "romAuthor": null,
+      "romOptions": [],
+      "tutorials": [],
+      "tournamentHelperUrl": "https://vpinhub.github.io/tournamenthelper/?tableId=GJmSgohLZb&releaseId=owEoCX2vBD",
+      "iscoredTag": "https://virtualpinballspreadsheet.github.io/?game=GJmSgohLZb&fileType=table#owEoCX2vBD",
+      "inPool": false
     },
     {
       "tableId": "5QyYcIX1",
